@@ -85,7 +85,7 @@ There are two ways to do this:
 
 ### Disabling filtering by default
 
-Not supported.
+That is not a feature supported by uBO. uBO is for people who share the view that the net is hostile by default and consequently uBO being disabled everywhere by default is incompatible with this view -- it would make no sense to have a malware list enabled by default just to have uBO disabled everywhere by default. AdGuard supports this mode, so you may want to use this instead.
 
 Blocklist mode can be achieved by specifically crafted Regular Expression trusted site directive:
 
