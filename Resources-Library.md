@@ -978,7 +978,7 @@ Parameters:
         - `on`<sup>1</sup> / `off`<sup>1</sup>
         - `true` / `t`<sup>3</sup> / `false` / `f`<sup>3</sup>,
         - `yes` / `y` / `no` / `n`,
-        - `necessary` / `required`<sup>4</sup>
+        - `necessary`<sup>4</sup> / `required`<sup>4</sup>
 
  - optional, cookie path, defaults to /; possible values: 
     - `/`: root path
