@@ -45,6 +45,8 @@ Forcing an update of the "uBlock filters" entry will also update additional reso
 
 ![_"Purge all caches"_ button](https://user-images.githubusercontent.com/585534/143480823-7b54e49d-fea7-4416-963d-c679243c770d.png)
 
+[Removed in 1.54.1b11](https://github.com/gorhill/uBlock/commit/bd7ce412244691290ca134aa344b831aa8f41c53).
+
 This will reset the "last update" timestamp for all of the subscribed filter lists. Essentially, this will cause all filter lists to become out of date. This can be used to force an update of all filter lists.
 
 Clicking this button with <kbd>Shift</kbd> (version [before 1.34](https://github.com/gorhill/uBlock/commit/972feae05d22239c46b837e64001f9f322724585) required also <kbd>Ctrl</kbd>) pressed will remove all locally cached content of filter lists, which will force uBO to rebuild all of its databases from the beginning.
