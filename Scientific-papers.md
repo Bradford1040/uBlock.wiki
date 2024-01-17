@@ -1,3 +1,13 @@
+### 2023
+
+* "Defining “Broken”: User Experiences and Remediation Tactics When
+Ad-Blocking or Tracking-Protection Tools Break a Website’s User Experience"
+  * https://www.usenix.org/system/files/sec23fall-prepub-83-nisenoff.pdf
+* "Early detection of new web tracking methods across 1.5 million sites"
+  * https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4356699
+* "Client-side energy and GHGs assessment of advertising and tracking in the news websites"
+  * https://onlinelibrary.wiley.com/doi/10.1111/jiec.13376 (not freely available)
+
 ### 2022
 
 * "On the Impact of Internal Webpage Selection when Evaluating Ad Blocker Performance"
