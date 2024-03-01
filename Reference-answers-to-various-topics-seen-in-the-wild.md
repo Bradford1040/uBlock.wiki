@@ -2,6 +2,11 @@
 
 ---
 
+- [Does uBO use service workers?](#does-ubo-use-service-workers)
+- [Does uBO open tabs on its own?](#does-ubo-open-tabs-on-its-own)
+
+---
+
 ### Does uBO use service workers?
 
 No.
