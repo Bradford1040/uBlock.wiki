@@ -49,7 +49,7 @@
     - [Nightmare mode](./Blocking-mode:-nightmare-mode)
 - [Strict blocking](./Strict-blocking)
     - [Badware risks](./Badware-risks)
-- [Reference answers to various topics seen in the wild](./wiki/Reference-answers-to-various-topics-seen-in-the-wild)
+- [Reference answers to various topics seen in the wild](./Reference-answers-to-various-topics-seen-in-the-wild)
 - [Overview of uBlock's network filtering engine](./Overview-of-uBlock's-network-filtering-engine)
     - [Overview of uBlock's network filtering engine: details](./Overview-of-uBlock's-network-filtering-engine:-details)
     - [Does uBlock Origin block ads or just hide them?](./Does-uBlock-Origin-block-ads-or-just-hide-them%3F)
