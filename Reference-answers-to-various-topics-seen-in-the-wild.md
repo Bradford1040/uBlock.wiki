@@ -16,7 +16,7 @@ uBO doesn't use [service workers](https://developer.mozilla.org/en-US/docs/Web/A
 - To search strings in asset viewer
 - To reverse-lookup lists in logger
 - To apply patches in differential updater
-- To serialize/unserialize large lists downloaded from remote servers and memory snapshots
+- To serialize/deserialize/compress/decompress large lists downloaded from remote servers and memory snapshots
 
 <sub><https://old.reddit.com/r/uBlockOrigin/comments/1b36y1l/service_workers_should_i_continue_to_block/></sub>
 
