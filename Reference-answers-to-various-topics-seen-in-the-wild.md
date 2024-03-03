@@ -18,7 +18,7 @@ Waiting for filter lists to be loaded in memory is a _one-time event_ when uBO l
 
 Do not follow random advice of people suggesting that you disable this setting, especially when they do not provide information on the adverse effects of doing so, they most likely lack the technical knowledge behind the setting, and are failing to ensure you are making an informed choice.
 
-You can find out how long it takes for uBO to be fully ready by opening the _Support_ pane in the dashboard and by finding the `allReadyAfter` entry at the bottom of the _troubleshooting information_ section.
+You can find out how long it takes for uBO to be fully ready by opening the _Support_ pane in the dashboard and by finding the `allReadyAfter` entry at the bottom of the _troubleshooting information_ section. Work is being done to reduce that initial delay.
 
 <sub>https://old.reddit.com/r/firefox/comments/1b4n48c/firefox_on_android_runs_much_better_after/</sub>
 
