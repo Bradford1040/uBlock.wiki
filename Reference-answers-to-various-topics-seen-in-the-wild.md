@@ -2,11 +2,22 @@
 
 ---
 
+- [Is a manually-installed uBO better and more performant?](#is-a-manually-installed-ubo-better-and-more-performant)
 - [Should I disable _"Suspend network activity until all filter lists are loaded"_ in uBO for Firefox/Firefox for Android?](#should-i-disable-suspend-network-activity-until-all-filter-lists-are-loaded-in-ubo-for-firefoxfirefox-for-android)
 - [Does uBO use service workers?](#does-ubo-use-service-workers)
 - [Does uBO open tabs on its own?](#does-ubo-open-tabs-on-its-own)
 
 ---
+
+### Is a manually-installed uBO better and more performant?
+
+No. Placebo-effect.
+
+uBO with the same exact configuration will behave the same whether manually-installed or webstore-installed.
+
+Whoever wants to argue about this can prove it using your browser's profiling tools, otherwise it's just an uninformed opinion.
+
+<sub>https://old.reddit.com/r/uBlockOrigin/comments/1b8ryuz/is_this_true/</sub>
 
 ### Should I disable _"Suspend network activity until all filter lists are loaded"_ in uBO for Firefox/Firefox for Android?
 
