@@ -18,7 +18,7 @@ Collapse the placeholder space left behind when some elements like an image or a
 
 ### Show the number of blocked requests on the icon
 
-Display in the badge of uBlock Origin (uBO)'s toolbar icon how many network requests were blocked on the webpage.
+Displays how many blocked network requests are on the webpage in uBlock Origin (uBO)'s badge toolbar icon.
 
 ### Make use of the context menu where appropriate
 
