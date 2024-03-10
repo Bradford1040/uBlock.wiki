@@ -409,7 +409,7 @@ Enabling this advanced setting restores its old functionality. Alternatively, yo
 
 <details><summary>1.23.0-1.45.3rc1.</summary>
 
-New in [1.23.0](https://github.com/gorhill/uBlock/commit/59c9a34d34a737f6bb48c4130c65f4fe0fa73806). Moved outside advanced settings in [1.45.3rc2/1.46](https://github.com/gorhill/uBlock/commit/a91781a4959c0381c8ab3230545e4e0f579d4a2c).
+New in [1.23.0](https://github.com/gorhill/uBlock/commit/59c9a34d34a737f6bb48c4130c65f4fe0fa73806), moved outside advanced settings in [1.45.3rc2/1.46](https://github.com/gorhill/uBlock/commit/a91781a4959c0381c8ab3230545e4e0f579d4a2c), see [The logger/Temporary exception filters](./The-logger#temporary-exception-filters).
 
 If set to `true`, it enables "exceptor" - the point-and-click feature to create temporary exception filters from within the summary pane in the logger.
 
