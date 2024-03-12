@@ -32,6 +32,7 @@
   - [modifyWebextFlavor](#modifyWebextFlavor)
   - [popupFontSize](#popupFontSize)
   - [popupPanelHeightMode](#popupPanelHeightMode)
+  - [popupPanelOrientation](#popupPanelOrientation)
   - [requestJournalProcessPeriod](#requestJournalProcessPeriod)
   - [requestStatsDisabled](#requestStatsDisabled)
   - [selfieAfter](#selfieAfter)
@@ -472,6 +473,19 @@ uBO [1.28.0](https://github.com/gorhill/uBlock/commit/5f4e6d80e0a36e180db3b4e906
 Set to `1` to force the height of the firewall pane to be no more than the height of the basic pane.
 
 Solves clipping of the Overview Panel - [#785 (comment)](https://github.com/uBlockOrigin/uBlock-issues/issues/785#issuecomment-622327450).
+
+***
+
+#### `popupPanelOrientation`
+
+Default: `unset`.
+
+uBO [1.56.1b15](https://github.com/gorhill/uBlock/commit/0d77ccded7) and above.
+
+Supported values:
+- `unset`: uBO decides whichever mode is best
+- `landscape`: force popup panel to landscape mode
+- `portrait`: force popup panel to portrait mode
 
 ***
 
