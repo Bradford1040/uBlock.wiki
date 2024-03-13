@@ -1,3 +1,5 @@
+[Back to *Deploying uBlock Origin*](Deploying-uBlock-Origin)
+***
 uBlock Origin (uBO) supports configuration through central policies. See browser documentation for administrators:
 
 - Chromium: ["Configuring Apps and Extensions by Policy"](https://www.chromium.org/administrators/configuring-policy-for-extensions/)
