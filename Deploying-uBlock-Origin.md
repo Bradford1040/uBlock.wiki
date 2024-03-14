@@ -1,4 +1,4 @@
-I do not know much about enterprise deployment, so let knowledgeable people guide you:
+I do not know much about enterprise deployment, so best to have knowledgeable people guide you:
 
 - [Improve performance and security by blocking ads on Windows Amazon WorkSpaces](https://aws.amazon.com/blogs/desktop-and-application-streaming/improve-performance-and-security-by-blocking-ads-on-windows-amazon-workspaces/)
 - [Managing Google Chrome with adblocking and security](https://web.archive.org/web/20220816090848/https://decentsecurity.com/ublock-for-google-chrome-deployment/) [via archive.org] by [SwiftOnSecurity](https://twitter.com/SwiftOnSecurity/status/783348579943317504)
