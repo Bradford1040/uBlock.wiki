@@ -965,7 +965,7 @@ Sets a cookie with the specified name, value, and path.
 Parameters:
  - required, cookie name to be set
  - required, cookie value; possible values:
-    - number: `>= 0 && <= 32767` (<= 15 up to [1.56.1b18](https://github.com/gorhill/uBlock/commit/9146134874050ee50a11e25f31034a2416cf5988))
+    - number: `>= 0 && <= 32767` (`<= 15` up to [1.56.1b18](https://github.com/gorhill/uBlock/commit/9146134874050ee50a11e25f31034a2416cf5988))
     - one of the predefined constants (in any case variation):
         - `accept` / `reject`,
         - `accepted`<sup>2</sup> / `rejected`<sup>2</sup> / `notaccepted`<sup>2</sup>,
