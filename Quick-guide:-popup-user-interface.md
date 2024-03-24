@@ -87,6 +87,9 @@ Click the _flash_ icon to enter [element zapper mode](./Element-zapper), which a
 
 #### Create a filter for the current site
 
+>[!NOTE]
+>This button will be missing when "My filters" list is disabled!
+
 Click the _eye-dropper_ icon to enter [element picker mode](./Element-picker), which allows you to create a filter by interactively picking an element on a page, thus permanently removing it from the page. The filters created through the element picker are added at the end of your own filter list in the _My filters_ pane in the dashboard.
 
 #### Report an issue with current website
