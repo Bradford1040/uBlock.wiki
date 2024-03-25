@@ -2,11 +2,9 @@ uBlock Origin (uBO) comes with a logger, which gives the ability to inspect what
 
 The logger is the tool of choice to see, understand, diagnose and fix the functioning of uBO.
 
-To access the logger, click on the _list_ icon of uBO's popup UI:<br>
+To access the logger, click on the _list_ icon of uBO's popup UI:
 
 ![list icon](https://user-images.githubusercontent.com/95879668/199077749-4d624b9b-271e-401c-bb43-922f3c17d1c7.png)
-
-
 
 On Mobile devices the icon is hidden by default, read these comments: [comment 1](https://github.com/uBlockOrigin/uBlock-issues/issues/1817#issuecomment-980795741) + [comment 2](https://github.com/uBlockOrigin/uBlock-issues/issues/1817#issuecomment-995115005 ) to know how to bring the icon back.
 
