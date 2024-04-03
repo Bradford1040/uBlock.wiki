@@ -812,7 +812,7 @@ Examples:
  - `example.com##+js(rmnt, #text, Example, condition, Exa)`
  - `example.com##+js(rmnt, script, timeLeft)`
 
-Also see: [replace-node-text](#replace-node-textjs-)
+Also see: [trusted-replace-node-text](#trusted-replace-node-textjs-)
 
 ***
 
