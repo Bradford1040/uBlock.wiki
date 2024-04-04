@@ -191,6 +191,14 @@ Examples:
 
 ***
 
+#### Verbose mode
+
+![speaker icon](https://github.com/uBlockOrigin/uBlock-issues/assets/886325/932d0dc6-3ca0-45a2-bb9e-13f993f481fa)
+
+Provide more information from injected scriptlets when available.
+
+***
+
 #### Export dialog
 
 ![clipboard icon](https://user-images.githubusercontent.com/886325/62764465-3fcc8080-ba8e-11e9-9388-46a73baf7332.png)
