@@ -64,6 +64,7 @@ Hold the <kbd>Shift</kbd> key while clicking the "Open the logger" icon to toggl
 - [Clear](#clear)
 - [Pause the logger](#pause-the-logger)
 - [Filtering the logger output](#filtering-the-logger-output)
+- [Verbose mode](#verbose-mode)
 - [Export dialog](#export-dialog)
 - [Settings dialog](#settings-dialog)
 - [Finding from which list(s) a static filter originates](#finding-from-which-lists-a-static-filter-originates)
