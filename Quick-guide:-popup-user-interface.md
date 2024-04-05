@@ -46,6 +46,7 @@ The per-site switches allow you to control some settings on a per-site basis. Se
 ![statistics section](https://user-images.githubusercontent.com/95879668/161407269-52821906-3d8b-4296-bbd9-2b5e9c2a5fcb.png)
 
 Shows the number of blocked network requests on the current page. The number of network requests blocked since installation is also displayed. (This is less useful; however, users appreciate this information). The percentage indicates the number of blocked requests out of the total number of requests made.
+Look at the advanced setting [`requestStatsDisabled`](/Advanced-settings#requeststatsdisabled) if you don't want to keept "Blocked since install" data between browsing sessions.
 
 ***
 
