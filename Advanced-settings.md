@@ -502,13 +502,15 @@ As a benign side effect to the fix, there is a delay in displaying the number of
 A lower delay than the default one could bring back the issue it's meant to fix.
 
 ***
+
 #### `requestStatsDisabled`
 
 Default: false
 
-uBO 1.56.1b9 and above.
+uBO [1.56.1b8](https://github.com/gorhill/uBlock/commit/e02ea69c86) and above.
 
 Controls if the "Blocked since install" count is saved. When set to true, the "Blocked since install" count will reflect the number of blocked requests since uBO launched, and as such is reset when the browser is closed. [This feature was introduced to fix issue 3100](https://github.com/uBlockOrigin/uBlock-issues/issues/3100).
+
 ***
 
 #### `selfieAfter`
