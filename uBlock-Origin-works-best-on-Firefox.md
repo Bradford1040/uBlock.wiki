@@ -18,7 +18,7 @@ For example, this allows the removal of specific tags in HTML documents before t
 
 ### Response body filtering
 
-See [Implement network filter option `replace=`](https://github.com/gorhill/uBlock/commit/7c3e060c01)>
+See [Implement network filter option `replace=`](https://github.com/gorhill/uBlock/commit/7c3e060c01).
 
 ### Browser launch
 
