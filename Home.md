@@ -62,6 +62,7 @@
     - [Counterpoint: Who cares about efficiency, I have 8 GB RAM and|or a quad core CPU](./Who-cares-about-efficiency,-I-have-8-GB-RAM-and%7Cor-a-quad-core-CPU)
     - [Myth: uBlock consumes over 80MB](./Myth:-uBlock-consumes-over-80MB)
     - [Myth: uBlock is just slightly less resource intensive than Adblock Plus](./Myth:-uBlock-is-just-slightly-less-resource-intensive-than-Adblock-Plus)
+    - [Myth: uBlock consumes several or several dozen GB of RAM](./Myth:‐uBlock‐consumes‐several‐or‐several‐dozen‐GB‐of‐RAM)
     - [Various videos showing side by side comparison of the load speed of complex sites](./Various-videos-showing-side-by-side-comparison-of-the-load-speed-of-complex-sites)
     - [Own memory usage: benchmarks over time](./Own-memory-usage:-benchmarks-over-time)
     - [Contributed memory usage: benchmarks over time](./Contributed-memory-usage:-benchmarks-over-time)
