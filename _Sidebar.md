@@ -46,7 +46,11 @@
     - [Does uBlock Origin block ads or just hide them?](./Does-uBlock-Origin-block-ads-or-just-hide-them%3F)
     - [Doesn't uBlock Origin add overhead to page load?](./Doesn't-uBlock-Origin-add-overhead-to-page-load%3F)
     - [About "Why uBlock Origin works so much better than Pi‑hole does?"](./About-%22Why-uBlock-Origin-works-so-much-better-than-Pi%E2%80%91hole-does%3F%22)
-- About uBlock's resource usage:
+- uBlock's blocking and protection effectiveness:
+    - [uBlock and others: Blocking ads, trackers, malwares](./uBlock-and-others:-Blocking-ads,-trackers,-malwares)
+    - [About "This other extension reports more stuff blocked!"](./About-%22This-other-extension-reports-more-stuff-blocked!%22)
+    - [About "uBlock is inferior in capabilities as a result of being lighter on the browser"](./About-%22uBlock-is-inferior-in-capabilities-as-a-result-of-being-lighter-on-the-browser%22)
+- uBlock's resource usage and efficiency:
     - [Memory footprint: what happens inside uBlock after installation](./Memory-footprint:-what-happens-inside-uBlock-after-installation)
     - [uBlock vs. ABP: efficiency compared](./uBlock-vs.-ABP:-efficiency-compared)
     - [Counterpoint: Who cares about efficiency, I have 8 GB RAM and|or a quad core CPU](./Who-cares-about-efficiency,-I-have-8-GB-RAM-and%7Cor-a-quad-core-CPU)
