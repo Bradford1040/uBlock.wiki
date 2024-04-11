@@ -404,7 +404,7 @@ property to remove is an element in an array.
 Version [1.57.0](https://github.com/gorhill/uBlock/commit/e7a0f8c7810c002bc7cec6a1160f8b091f8ea52e) extend syntax with two special token properties:
 - `[-]`: remove an array entry if part right of `[-]` matches the
   inspected item.
-- `{-}`: remove a property if part right of `{-}` mmatches the
+- `{-}`: remove a property if part right of `{-}` matches the
   inspected item.
 
 When used without parameters, will log current hostname + json payload to the console.  
