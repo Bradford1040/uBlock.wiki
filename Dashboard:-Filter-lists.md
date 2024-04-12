@@ -11,6 +11,8 @@ The _Filter lists_ pane is where you subscribe to filter lists that feed into uB
 
 The picture below shows uBO's default selection of filter lists. You can add more or remove some filter lists already selected by default. (Most other blockers only enable EasyList.)
 
+[Hosts files](./Static-filter-syntax#hosts-files) are also supported.
+
 If you remove filter lists, keeping the _uBlock filters_ is strongly recommended due to their optimization for uBO.
 
 The likelihood of page breakage increases with more filter lists added. When this issue occurs, you should report it to the maintainers of the corresponding filter list or create an exception filter to fix it for yourself.
