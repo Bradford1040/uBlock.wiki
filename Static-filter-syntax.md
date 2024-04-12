@@ -232,8 +232,12 @@ If the filter is a filename, it is best to prepend with a slash to ensure it's n
 /example.js
 ```
 
-Related: [More about hosts files](./Block-more%2C-way-more)  
-See also: [Narrowing options for network filters](./Filter-Performance#narrowing-options-for-network-filters)
+Related: 
+- [More about hosts files in uBO](./Block-more%2C-way-more)  
+- [Even more about hosts files in uBO](./Counterarguments#just-use-a-hosts-file)  
+
+See also: 
+- [Narrowing options for network filters](./Filter-Performance#narrowing-options-for-network-filters)
 
 ***
 
