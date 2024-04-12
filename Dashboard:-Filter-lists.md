@@ -128,4 +128,4 @@ You can subscribe to 3rd-party filter lists by clicking on a link for them on th
 `https://forums.lanik.us/*`  
 `https://github.com/*`  
 `https://*.github.io/`  
-`https://*.letsblock.it/*` - New in [1.41.7b0](https://github.com/gorhill/uBlock/commit/26048a11bcd002cafc4b2b2fdcb709115a2e07e4).
+~~`https://*.letsblock.it/*`~~ - New in [1.41.7b0](https://github.com/gorhill/uBlock/commit/26048a11bcd002cafc4b2b2fdcb709115a2e07e4). Removed in [1.57.1b3](https://github.com/gorhill/uBlock/releases/tag/1.57.1b3) due to ["Shutting down the letsblock.it project and its official instance"](https://github.com/uBlockOrigin/uBlock-issues/discussions/3194)
