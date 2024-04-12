@@ -12,6 +12,7 @@
     - [Thunderbird Add-ons ↗︎](https://addons.thunderbird.net/thunderbird/addon/ublock-origin/)
     - [Downloaded package](https://github.com/gorhill/uBlock/tree/master/dist#install)
     - [Source (for developers)](https://github.com/gorhill/uBlock/tree/master/dist#build-instructions-for-developers)
+    - [About Safari support](https://github.com/uBlockOrigin/uBlock-issues/discussions/3197)
 - [The toolbar icon](./Toolbar-icon)
 - [The popup user interface](./Quick-guide:-popup-user-interface)
     - [The per-site switches](./Per-site-switches)
