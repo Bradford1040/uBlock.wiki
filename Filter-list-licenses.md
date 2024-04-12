@@ -69,8 +69,8 @@ THA: EasyList Thailand |||||[Apache 2.0](https://github.com/easylist-thailand/ea
 TUR: AdGuard Turkish‎ ||[GPL3](https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE)|||
 VIE: ABPVN List‎ ||[GPL3](https://github.com/abpvn/abpvn/blob/master/LICENSE)|||
 
-GNU General Public License 3.0 (**GPL3**) - https://gnu.org/licenses/gpl-3.0.en.html  
-GNU Affero General Public License 3.0 (**AGPL3**) - https://gnu.org/licenses/agpl-3.0.en.html
+GNU General Public License 3.0 (**GPL3**) - https://www.gnu.org/licenses/gpl-3.0.en.html  
+GNU Affero General Public License 3.0 (**AGPL3**) - https://www.gnu.org/licenses/agpl-3.0.en.html
 
 Creative Commons - Attribution 3.0 (**CC BY 3.0**) - https://creativecommons.org/licenses/by/3.0/  
 Creative Commons - Attribution-ShareAlike 3.0 (**CC BY-SA 3.0**) - https://creativecommons.org/licenses/by-sa/3.0/  
@@ -81,9 +81,9 @@ Creative Commons - Attribution-ShareAlike 4.0 (**CC BY-SA 4.0**) - https://creat
 Creative Commons - Attribution-NonCommercial-ShareAlike 4.0  (**CC BY-NC-SA 4.0**) - https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 Creative Commons - Public Domain Dedication 1.0 (**CC0 1.0**) - https://creativecommons.org/publicdomain/zero/1.0/  
-Unlicense - https://unlicense.org/  
+Unlicense - https://unlicense.org/
 
-Apache 2.0 - https://apache.org/licenses/LICENSE-2.0.html/
+Apache 2.0 - https://apache.org/licenses/LICENSE-2.0
 
 MIT - https://mit-license.org/
 
