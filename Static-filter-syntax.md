@@ -233,7 +233,7 @@ If the filter is a filename, it is best to prepend with a slash to ensure it's n
 ```
 
 Related: 
-- [Hosts files in uBO: Block-more,-way-more](./Block-more%2C-way-more)  
+- [Hosts files in uBO: Block more, way more](./Block-more%2C-way-more)  
 - [Hosts files at OS level vs hosts files in uBO](./Counterarguments#just-use-a-hosts-file)  
 
 See also: 
