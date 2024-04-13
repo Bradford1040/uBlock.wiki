@@ -71,6 +71,7 @@
     - [Various videos showing side by side comparison of the load speed of complex sites](./Various-videos-showing-side-by-side-comparison-of-the-load-speed-of-complex-sites)
     - [Own memory usage: benchmarks over time](./Own-memory-usage:-benchmarks-over-time)
     - [Contributed memory usage: benchmarks over time](./Contributed-memory-usage:-benchmarks-over-time)
+    - [Can uBO crash a browser?](./Can-uBO-crash-a-browser%3F)
 - [Tools, tests](./Tools)
 - [Deploying uBlock Origin](./Deploying-uBlock-Origin)
 - Troubleshooting:
