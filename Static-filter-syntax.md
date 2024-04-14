@@ -203,6 +203,7 @@ uBO extends ABP filter syntax.
 - [$redirect](#redirect)
 - [$redirect-rule](#redirect-rule)
 - [$removeparam](#removeparam)
+- [$replace](#replace)
 
 ## Static network filtering
 
@@ -900,6 +901,10 @@ Poorly crafted `removeparam` filters can have harmful effects on performance. Ex
 Cosmetically added params cannot be removed via `removeparam` (see related comment: [760#issuecomment-724703650](https://github.com/uBlockOrigin/uBlock-issues/issues/760#issuecomment-724703650) and invalid issues: [#1704](https://github.com/uBlockOrigin/uBlock-issues/issues/1704), [#1767](https://github.com/uBlockOrigin/uBlock-issues/issues/1767), [#1951](https://github.com/uBlockOrigin/uBlock-issues/issues/1951), [#2498](https://github.com/uBlockOrigin/uBlock-issues/issues/2498))
 
 See also: [Filter Performance](./Filter-Performance#removeparam-modifier)
+
+#### `replace`
+
+See <https://adguard.com/kb/general/ad-filtering/create-own-filters/#replace-modifier>
 
 ***
 
