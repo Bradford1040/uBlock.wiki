@@ -6,8 +6,8 @@
     - [Web page components](http://raymondhill.net/ublock/tiles1.html)
     - [Style overriding](http://raymondhill.net/ublock/adbox.html)
     - [Popups](http://raymondhill.net/ublock/popup.html)
-    - [ABP Test Pages](https://testpages.adblockplus.org/)
-    - [AdGuard Test Pages](https://testcases.agrd.dev "in the past https://testcases.adguard.com/")
+    - [ABP Test Pages](https://abptestpages.org/ "in the past 'https://testpages.adblockplus.org/'")
+    - [AdGuard Test Pages](https://testcases.agrd.dev "in the past 'https://testcases.adguard.com/'")
 - [uBlock Origin tests](https://gorhill.github.io/uBlock/tests/)
     - HNTrie: tests
     - HNTrie, small (2) to medium (~1000) set: benchmarks
