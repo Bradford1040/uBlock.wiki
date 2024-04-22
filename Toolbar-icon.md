@@ -22,6 +22,8 @@ When you launch uBO, it needs to load all settings and filter lists in memory to
 
 ![Screenshot from 2023-03-18 12-50-34](https://user-images.githubusercontent.com/585534/226121557-0428852b-59a6-4320-ab77-d5ca68a8cdf7.png)
 
+uBO's [dashboard](./Dashboard) might be blank / white / inaccessible during that time.
+
 ---
 
 A yellowish toolbar icon badge `!` means some network requests were fired by the browser while uBO was not ready to filter properly, potentially leading to ads/trackers/etc. not being filtered in some of the already opened webpages:
