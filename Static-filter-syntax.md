@@ -78,6 +78,9 @@ Incorrect usage:
 - `!#include https://github.com/uBlockOrigin/uAssets/blob/master/filters/filters.txt`
 - `!#include ../filters.txt`
 
+Related discussion and live example of usefulness:
+- https://github.com/yourduskquibbles/webannoyances/issues/67
+
 ***
 
 #### `!#if [condition]`
