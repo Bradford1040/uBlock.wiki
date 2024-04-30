@@ -74,6 +74,7 @@ Hold the <kbd>Shift</kbd> key while clicking the "Open the logger" icon to toggl
     - [Dynamic URL filtering rules](#dynamic-url-filtering-rules)
     - [Static network filters](#static-network-filters)
     - [Temporary exception filters](#temporary-exception-filters)
+
 ***
 
 ### Components
