@@ -64,6 +64,7 @@ Hold the <kbd>Shift</kbd> key while clicking the "Open the logger" icon to toggl
 - [Clear](#clear)
 - [Pause the logger](#pause-the-logger)
 - [Filtering the logger output](#filtering-the-logger-output)
+- [Behind the scene network requests](./Behind-the-scene-network-requests)
 - [Verbose mode](#verbose-mode)
 - [Export dialog](#export-dialog)
 - [Settings dialog](#settings-dialog)
@@ -73,7 +74,6 @@ Hold the <kbd>Shift</kbd> key while clicking the "Open the logger" icon to toggl
     - [Dynamic URL filtering rules](#dynamic-url-filtering-rules)
     - [Static network filters](#static-network-filters)
     - [Temporary exception filters](#temporary-exception-filters)
-
 ***
 
 ### Components
