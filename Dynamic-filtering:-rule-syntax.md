@@ -29,7 +29,9 @@ A rule always automatically propagates to all subdomains of the source hostname 
 
 Given that rules always propagate to subdomains, there is no need to prefix the hostname part with a wildcard `*.`, doing so is invalid and will cause the the rule to be discarded.
 
-By default uBO also applies some special `behind-the-scene` scope rules: [Behind the scene network requests](./Behind-the-scene-network-requests).
+By default uBO also applies some special `behind-the-scene` scope rules: 
+- [Behind the scene network requests](./Behind-the-scene-network-requests)
+- https://github.com/uBlockOrigin/uBlock-issues/discussions/3226
 
 The type is the type of the fetched resource.
 
