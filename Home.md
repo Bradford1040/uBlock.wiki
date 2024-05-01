@@ -87,11 +87,11 @@
 
 
 <details><summary>Unsorted topics:</summary>
-
 - [Privacy stuff](./Privacy-stuff)
 - [Tricks and tips waterfall](./Tips-and-tricks-waterfall)
 - [How to ...](./How-to-...)
 - [Counterpoints: unsorted](./Counterarguments)
 - [Reference description of uBO in various extensions stores](./Reference-description-of-uBO-in-various-extensions-stores)
 - [Draft version of this wiki](https://github.com/uBlockOrigin/uBlock-issues/wiki)
+- [uBO's unofficial websites](./Unofficial-websites)
 </details>
