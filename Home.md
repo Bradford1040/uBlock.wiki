@@ -12,6 +12,7 @@
     - [Thunderbird Add-ons ↗︎](https://addons.thunderbird.net/thunderbird/addon/ublock-origin/)
     - [Downloaded package](https://github.com/gorhill/uBlock/tree/master/dist#install)
     - [Source (for developers)](https://github.com/gorhill/uBlock/tree/master/dist#build-instructions-for-developers)
+    - [uBlock Origin Core (Node.js)](https://github.com/gorhill/uBlock/tree/master/platform/nodejs#ublock-origin-core)
     - [About Safari support](https://github.com/uBlockOrigin/uBlock-issues/discussions/3197)
 - [The toolbar icon](./Toolbar-icon)
 - [The popup user interface](./Quick-guide:-popup-user-interface)
@@ -74,6 +75,8 @@
     - [Can uBO crash a browser?](./Can-uBO-crash-a-browser%3F)
 - [Tools, tests](./Tools)
 - [Deploying uBlock Origin](./Deploying-uBlock-Origin)
+- uBlock Origin Core (Node.js):
+   - [Split out uBO core functionality into separate module](./uBlock-Origin-Core-(Node.js)) 
 - Troubleshooting:
     - [Privileged Pages](./Privileged-Pages)
     - [Software known to have uninstalled uBlock Origin](./Software-known-to-have-uninstalled-uBlock-Origin)
