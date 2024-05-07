@@ -51,6 +51,7 @@
     - [uBlock and others: Blocking ads, trackers, malwares](./uBlock-and-others:-Blocking-ads,-trackers,-malwares)
     - [About "This other extension reports more stuff blocked!"](./About-%22This-other-extension-reports-more-stuff-blocked!%22)
     - [About "uBlock is inferior in capabilities as a result of being lighter on the browser"](./About-%22uBlock-is-inferior-in-capabilities-as-a-result-of-being-lighter-on-the-browser%22)
+    - [Does uBlock protect against fingerprinting?](./Does-uBO-protect-against-fingerprinting%3F)
 - uBlock's resource usage and efficiency:
     - [Memory footprint: what happens inside uBlock after installation](./Memory-footprint:-what-happens-inside-uBlock-after-installation)
     - [uBlock vs. ABP: efficiency compared](./uBlock-vs.-ABP:-efficiency-compared)
@@ -64,6 +65,7 @@
     - [Can uBO crash a browser?](./Can-uBO-crash-a-browser%3F)
 - [Tools, tests](./Tools)
 - [Deploying uBlock Origin](./Deploying-uBlock-Origin)
+- [Proposal for integration/unit testing](https://github.com/uBlockOrigin/uBlock-issues/issues/36)
 - uBlock Origin Core (Node.js):
    - [Split out uBO core functionality into separate module](./uBlock-Origin-Core-(Node.js)) 
 - Troubleshooting:
