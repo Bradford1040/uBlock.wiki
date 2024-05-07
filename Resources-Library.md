@@ -4,7 +4,8 @@
  - [Defuser scriptlets](#defuser-scriptlets)
  - [Empty redirect resources](#empty-redirect-resources)
  - [URL-specific sanitized redirect resources](#url-specific-sanitized-redirect-resources-surrogates)
- - [Other](#other)
+ - [Other (deprecated/outdated)](#other)
+ - [Scriptlets and Redirects compatibility tables between uBlock Origin / AdGuard / Adblock Plus](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/compatibility-table.md)
  - [Glossary](#glossary)
 
 
