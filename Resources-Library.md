@@ -1070,6 +1070,8 @@ Set a local/session storage entry to a specific, allowed value. Scriptlet won't 
         - `false`, `true`
         - `on`, `off`
         - `yes`, `no`
+        - `accept`, `reject` <sup>[1.57.3b9](https://github.com/gorhill/uBlock/commit/363ad6795c6fdbc42bf9aae468f1cb81bd990ab0)</sup>
+        - `accepted`, `rejected` <sup>[1.57.3b9](https://github.com/gorhill/uBlock/commit/363ad6795c6fdbc42bf9aae468f1cb81bd990ab0)</sup>
         - `{}`: empty object
         - `[]`: empty array
         - `""`
