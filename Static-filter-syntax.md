@@ -8,7 +8,9 @@ Starting with [1.46.1b15](https://github.com/gorhill/uBlock/commit/81498474d6d44
 - [Pre-parsing directives](#pre-parsing-directives)
 - [Extended syntax](#extended-syntax)
     - [Static network filtering](#static-network-filtering)
+        - [HOSTS files](#hosts-files)
         - [Modifier filters](#modifier-filters)
+        - [Narrowing options for network filters ↪](./Filter-Performance#narrowing-options-for-network-filters)
     - [Static extended filtering](#static-extended-filtering)
         - [Entity](#entity)
         - [Specific-generic](#specific-generic)
@@ -240,9 +242,6 @@ If the filter is a filename, it is best to prepend with a slash to ensure it's n
 Related: 
 - [Hosts files in uBO: Block more, way more](./Block-more%2C-way-more)  
 - [Hosts files at OS level vs hosts files in uBO](./Counterarguments#just-use-a-hosts-file)  
-
-See also: 
-- [Narrowing options for network filters](./Filter-Performance#narrowing-options-for-network-filters)
 
 ***
 
