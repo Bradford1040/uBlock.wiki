@@ -11,7 +11,7 @@ The _Filter lists_ pane is where you subscribe to filter lists that feed into uB
 
 The picture below shows uBO's default selection of filter lists. You can add more or remove some filter lists already selected by default. (Most other blockers only enable EasyList.)
 
-[Hosts files](./Static-filter-syntax#hosts-files) are also supported.
+[Hosts files](./Static-filter-syntax#hosts-files) are also supported, by default two Hosts lists are shipped with uBlock: "Peter Lowe’s Ad and tracking server list" (enabled by default) and "Dan Pollock’s hosts file" (disabled by default).
 
 If you remove filter lists, keeping the _uBlock filters_ is strongly recommended due to their optimization for uBO.
 
