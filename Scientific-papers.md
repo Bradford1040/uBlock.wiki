@@ -60,6 +60,11 @@ Ad-Blocking or Tracking-Protection Tools Break a Website’s User Experience"
 
 ## Other helpful reference materials
 
+### 2024
+
+- DebugBear Blog: ["How Do Chrome Extensions Impact Website Performance In 2024?"](https://www.debugbear.com/blog/chrome-extensions-website-performance)
+    - ["The Impact of ad blocking on website performance"](https://www.debugbear.com/blog/chrome-extensions-website-performance#the-impact-of-ad-blocking-on-website-performance)
+
 ### 2022
 
 - testachats (Belgium): [Le bloqueur de publicité gratuit de Google Chrome ne bloque pratiquement aucune pub](https://www.test-achats.be/hightech/internet/news/adblocker-google-chrome)
