@@ -53,6 +53,18 @@ This will reset the "last update" timestamp for all of the subscribed filter lis
 
 Clicking this button with <kbd>Shift</kbd> (version [before 1.34](https://github.com/gorhill/uBlock/commit/972feae05d22239c46b837e64001f9f322724585) required also <kbd>Ctrl</kbd>) pressed will remove all locally cached content of filter lists, which will force uBO to rebuild all of its databases from the beginning.
 
+The discussion should be continued in already existing main discussion threads:
+- [Remove "Purge all caches" button](https://github.com/uBlockOrigin/uBlock-issues/discussions/3022)
+- [Reference answer to "Is it possible to automate 'purge all caches' + 'update now' [every x minutes]?"](https://github.com/uBlockOrigin/uBlock-issues/discussions/2958)
+
+because there already exists a big pile of unnecessarily created duplicates:
+- [Unable to Purge and Manually update Filter list as NEEDED for YouTube.](https://github.com/uBlockOrigin/uAssets/issues/22028)
+- [Clear cache button disappeared](https://github.com/uBlockOrigin/uBlock-issues/discussions/3081)
+- [Purge gone?](https://github.com/uBlockOrigin/uAssets/discussions/22043)
+- [BUG missing purge cached filter lists](https://github.com/uBlockOrigin/uBlock-issues/issues/3090)
+- [Purge All Cache is gone](https://github.com/uBlockOrigin/uBlock-issues/issues/3112)
+- [Auto update filter list / add back purge button](https://github.com/uBlockOrigin/uBlock-issues/issues/3263)
+
 ***
 
 ### Auto-update filter lists
