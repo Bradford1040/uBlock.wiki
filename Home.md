@@ -52,6 +52,7 @@
     - [Nightmare mode](./Blocking-mode:-nightmare-mode)
 - [Strict blocking](./Strict-blocking)
     - [Badware risks](./Badware-risks)
+- [Few words about re-design of uBO's user interface](./Few-words-about-re‐design-of-uBO's-user-interface)
 - [Reference answers to various topics seen in the wild](./Reference-answers-to-various-topics-seen-in-the-wild)
 - [Overview of uBlock's network filtering engine](./Overview-of-uBlock's-network-filtering-engine)
     - [Overview of uBlock's network filtering engine: details](./Overview-of-uBlock's-network-filtering-engine:-details)
