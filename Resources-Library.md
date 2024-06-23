@@ -784,6 +784,10 @@ Examples:
  - `example.com##+js(rpnt, #text, Example Domain, Changed, condition, Example, stay, 1)`
  - `example.com##+js(rpnt, script, /devtoolsDetector\.launch\(\)\;/, , sedCount, 1)`
 
+Related discussions:
+- [New rpnt (prev. sed) scriptlet](https://github.com/uBlockOrigin/uAssets/discussions/18185)
+- [Using trusted-replace-node-text](https://github.com/uBlockOrigin/uAssets/discussions/23769)
+
 Also see: [remove-node-text](#remove-node-textjs-)
 
 ***
