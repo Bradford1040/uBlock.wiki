@@ -8,3 +8,5 @@ Examples:
 
 These are just bogus / [virtual memory](https://en.wikipedia.org/wiki/Virtual_memory) readings, not real RAM usage.  
 All technical explanations are contained in the linked issues above.
+
+Hence there is no point in spamming the issue tracker by creating new duplicates over and over, discussion and sharing opinions should be continued in already existing threads, new threads will be labeled as `invalid` or `duplicate` and closed.
