@@ -65,6 +65,8 @@ because there already exists a big pile of unnecessarily created duplicates:
 - [Purge All Cache is gone](https://github.com/uBlockOrigin/uBlock-issues/issues/3112)
 - [Auto update filter list / add back purge button](https://github.com/uBlockOrigin/uBlock-issues/issues/3263)
 
+hence there is no point in spamming the issue tracker by creating new duplicates over and over, new threads will be labeled as `invalid` or `duplicate` and closed.
+
 ***
 
 ### Auto-update filter lists
