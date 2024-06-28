@@ -64,6 +64,7 @@
     - [About "This other extension reports more stuff blocked!"](./About-%22This-other-extension-reports-more-stuff-blocked!%22)
     - [About "uBlock is inferior in capabilities as a result of being lighter on the browser"](./About-%22uBlock-is-inferior-in-capabilities-as-a-result-of-being-lighter-on-the-browser%22)
     - [Does uBlock protect against fingerprinting?](./Does-uBO-protect-against-fingerprinting%3F)
+    - [Does uBlock has parental control or password protection?](./Does-uBO-has-a-parental-control-or-password-protection%3F)
 - uBlock's resource usage and efficiency:
     - [Memory footprint: what happens inside uBlock after installation](./Memory-footprint:-what-happens-inside-uBlock-after-installation)
     - [uBlock vs. ABP: efficiency compared](./uBlock-vs.-ABP:-efficiency-compared)
