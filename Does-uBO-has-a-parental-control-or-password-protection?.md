@@ -9,3 +9,6 @@ Most of related issues/discussions/feature requests to implement such functional
 - (01.2021) [Is it possible to add some kind of password protection?](https://github.com/uBlockOrigin/uBlock-issues/issues/1434)
 - (04.2023) [Can hide blocking page](https://github.com/uBlockOrigin/uBlock-issues/issues/2576)
 - (06.2024) [Proceed button should not be allowed](https://github.com/uBlockOrigin/uBlock-issues/issues/3281)
+
+
+Hence there is no point in spamming the issue tracker by creating new duplicates over and over, discussion and sharing opinions should be continued in already existing threads, new threads will be labeled as `invalid` or `duplicate` and closed.
