@@ -1020,8 +1020,8 @@ Parameters:
         - `true` / `t`<sup>3</sup> / `false` / `f`<sup>3</sup>,
         - `yes` / `y` / `no` / `n`,
         - `necessary`<sup>4</sup> / `required`<sup>4</sup>
-        - `approved`<sup>5</sup>, `disapproved`<sup>5</sup>
-        - `hide`<sup>6</sup>, `hidden`<sup>6</sup>
+        - `approved`<sup>5</sup> / `disapproved`<sup>5</sup>
+        - `hide`<sup>6</sup> / `hidden`<sup>6</sup>
 
  - optional, cookie path, defaults to /; possible values: 
     - `/`: root path
