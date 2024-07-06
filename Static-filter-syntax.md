@@ -13,7 +13,7 @@ Starting with [1.46.1b15](https://github.com/gorhill/uBlock/commit/81498474d6d44
         - [Narrowing options for network filters ↪](./Filter-Performance#narrowing-options-for-network-filters)
     - [Static extended filtering](#static-extended-filtering)
         - [Entity](#entity)
-        - [Hostame regex](#hostname-regex)
+        - [Hostname regex](#hostname-regex)
         - [Specific-generic](#specific-generic)
         - [Cosmetic filters](#cosmetic-filters)
             - [Procedural cosmetic filters ↪](./Procedural-cosmetic-filters)
