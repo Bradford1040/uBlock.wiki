@@ -927,8 +927,6 @@ Transform the path/query/hash portion of a URL.
 
 See <https://adguard.com/kb/general/ad-filtering/create-own-filters/#urltransform-modifier>
 
-Related issue/discussion: [Anti-redirect scriptlet for vk.com (href-sanitizer)](https://github.com/uBlockOrigin/uBlock-issues/issues/2531)
-
 [Documentation to be completed]
 
 ***
