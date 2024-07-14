@@ -21,11 +21,11 @@ Also there exists a big pile of invalid issues created over years by Canary user
 - (08.2017) [gorhill/uBlock/issues/2896#issuecomment-324897929](https://github.com/gorhill/uBlock/issues/2896#issuecomment-324897929)
 - (06.2018) [uBlockOrigin/uBlock-issues/issues/57#issuecomment-394481405](https://github.com/uBlockOrigin/uBlock-issues/issues/57#issuecomment-394481405)
 - (08.2018) [uBlockOrigin/uBlock-issues/issues/177#issuecomment-414500231](https://github.com/uBlockOrigin/uBlock-issues/issues/177#issuecomment-414500231)
-- (10.2018) [uBlockOrigin/uBlock-issues/issues/273#issuecomment-430796056)](https://github.com/uBlockOrigin/uBlock-issues/issues/273#issuecomment-430796056)
-- (11.2018) [uBlockOrigin/uBlock-issues/issues/294#issuecomment-434950694)](https://github.com/uBlockOrigin/uBlock-issues/issues/294#issuecomment-434950694)
-- (11.2018) [uBlockOrigin/uBlock-issues/issues/294#issuecomment-435066706)](https://github.com/uBlockOrigin/uBlock-issues/issues/294#issuecomment-435066706)
-- (04.2021) [uBlockOrigin/uBlock-issues/issues/1562#issuecomment-824048891)](https://github.com/uBlockOrigin/uBlock-issues/issues/1562#issuecomment-824048891)
-- (06.2022) [uBlockOrigin/uBlock-issues/issues/2139#issuecomment-1153992778)](https://github.com/uBlockOrigin/uBlock-issues/issues/2139#issuecomment-1153992778)
-- (07.2024) [uBlockOrigin/uBlock-issues/issues/3217#issuecomment-2227376037)](https://github.com/uBlockOrigin/uBlock-issues/issues/3217#issuecomment-2227376037)
+- (10.2018) [uBlockOrigin/uBlock-issues/issues/273#issuecomment-430796056](https://github.com/uBlockOrigin/uBlock-issues/issues/273#issuecomment-430796056)
+- (11.2018) [uBlockOrigin/uBlock-issues/issues/294#issuecomment-434950694](https://github.com/uBlockOrigin/uBlock-issues/issues/294#issuecomment-434950694)
+- (11.2018) [uBlockOrigin/uBlock-issues/issues/294#issuecomment-435066706](https://github.com/uBlockOrigin/uBlock-issues/issues/294#issuecomment-435066706)
+- (04.2021) [uBlockOrigin/uBlock-issues/issues/1562#issuecomment-824048891](https://github.com/uBlockOrigin/uBlock-issues/issues/1562#issuecomment-824048891)
+- (06.2022) [uBlockOrigin/uBlock-issues/issues/2139#issuecomment-1153992778](https://github.com/uBlockOrigin/uBlock-issues/issues/2139#issuecomment-1153992778)
+- (07.2024) [uBlockOrigin/uBlock-issues/issues/3217#issuecomment-2227376037](https://github.com/uBlockOrigin/uBlock-issues/issues/3217#issuecomment-2227376037)
 
 Hence there is no point in spamming the issue tracker by creating new invalid issues over and over, new threads will be labeled as `invalid` or `duplicate` and closed.
