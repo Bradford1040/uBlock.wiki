@@ -1,4 +1,5 @@
 - [[Wiki home|Home]]
+- [About the Wiki documentation](./About-the-Wiki-documentation)
 - [Permissions](./Permissions)
     - [Can you trust uBlock Origin?](./Can-you-trust-uBlock-Origin%3F)
 - [Privacy policy](./Privacy-policy)
