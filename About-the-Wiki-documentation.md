@@ -7,6 +7,6 @@ Regardless of that, if you notice that the uBlock Wiki documentation lacks somet
 - for smaller issues like: typos, grammar, spelling, formatting, use already existing thread: [Wiki grammar and spelling fixes](https://github.com/uBlockOrigin/uBlock-issues/discussions/1958).
 - or alternatively you can edit Wiki [mirror](https://github.com/uBlockOrigin/uBlock-issues/wiki) yourself if you have enough knowledge about uBlock Origin project.
 
-**Do not** create issues in Issues (`https://github.com/uBlockOrigin/uBlock-issues/issues`) as it's reserved for issues related to uBlock Origin only, and not for documentation issues, see:
+**Do not** report Wiki related issues in Issues (`https://github.com/uBlockOrigin/uBlock-issues/issues`) as it's reserved for issues related to uBlock Origin only, and not for documentation issues, see:
 - [uBlockOrigin/uBlock-issues/discussions/3209#discussioncomment-9111920](https://github.com/uBlockOrigin/uBlock-issues/discussions/3209#discussioncomment-9111920)
 - [uBlockOrigin/uBlock-issues/issues/3280#issuecomment-2193971914](https://github.com/uBlockOrigin/uBlock-issues/issues/3280#issuecomment-2193971914)
