@@ -8,7 +8,7 @@ uBO is a Manifest v2 extension, hence the warning in your Google Chrome browser.
 
 ![b](https://github.com/user-attachments/assets/2dc9d217-5c52-441a-b406-e29180707df8)
 
-uBO Lite (uBOL) is a pared-down version of uBO with a best effort at converting filter lists used by uBO into a Manifest v3-compliant approach, with a focus on reliability and efficiency as has been the case with uBO since first published in June 2014.
+[uBO Lite (uBOL)](https://github.com/uBlockOrigin/uBOL-home) is a pared-down version of uBO with a best effort at converting filter lists used by uBO into a Manifest v3-compliant approach, with a focus on reliability and efficiency as has been the case with uBO since first published in June 2014.
 
 However the focus on reliability and efficiency in a Manifest v3 environment meant having to sacrifice many features beyond those not possible within a Manifest v3 framework.
 
