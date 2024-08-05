@@ -1754,13 +1754,6 @@ Prebid-ads shim. `canRunAds`/`isAdBlockActive`?
 
 Also see: [AdGuard `prebid-ads`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-redirects.md#prebid-ads)
 
-### adfly-defuser.js [↪](https://github.com/gorhill/uBlock/blob/a94df7f3b27080ae2dcb3b914ace39c0c294d2f6/assets/resources/scriptlets.js#L805)
-Defuses anti-blocker on adfly shortened links.
-
-Also see: [AdGuard `prevent-adfly`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#prevent-adfly)
-
-***
-
 ## Empty redirect resources
 These are smallest/shortest/fastest to execute files. Should be used in network filters as a parameter to `$redirect` option.
 They purpose is to mislead page to think that real files have been served.
