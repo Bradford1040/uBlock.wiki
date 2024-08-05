@@ -86,7 +86,6 @@
 - [popads-dummy](#popads-dummyjs-)
 - [popads](#popadsjs-)
 - [prebid-ads](#prebid-adsjs-)
-- [adfly-defuser](#adfly-defuserjs-)
 
 ***
 
