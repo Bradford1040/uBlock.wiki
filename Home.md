@@ -14,7 +14,7 @@
     - [Downloaded package](https://github.com/gorhill/uBlock/tree/master/dist#install)
     - [Source (for developers)](https://github.com/gorhill/uBlock/tree/master/dist#build-instructions-for-developers)
     - [uBlock Origin Core (Node.js)](https://github.com/gorhill/uBlock/tree/master/platform/nodejs#ublock-origin-core)
-    - [About Safari and Canary support](./About-Safari-and-Canary-support)
+    - [About Safari, Canary, Tor and Kiwi support](./About-Safari-and-Canary-support)
 - [The toolbar icon](./Toolbar-icon)
 - [The popup user interface](./Quick-guide:-popup-user-interface)
     - [The per-site switches](./Per-site-switches)
