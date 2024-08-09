@@ -4,6 +4,10 @@
     - [Can you trust uBlock Origin?](./Can-you-trust-uBlock-Origin%3F)
 - [Privacy policy](./Privacy-policy)
     - [Why don't you accept donations?](./Why-don't-you-accept-donations%3F)
+- Info:
+    - [Source (for developers)](https://github.com/gorhill/uBlock/tree/master/dist#build-instructions-for-developers)
+    - [uBlock Origin Core (Node.js)](https://github.com/gorhill/uBlock/tree/master/platform/nodejs#ublock-origin-core)
+    - [About Safari, Canary, Tor and Kiwi support](./About-Safari-and-Canary-support)
 - [The toolbar icon](./Toolbar-icon)
 - [The popup user interface](./Quick-guide:-popup-user-interface)
     - [The per-site switches](./Per-site-switches)
