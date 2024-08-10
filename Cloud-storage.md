@@ -83,3 +83,5 @@ uBO does not support auto-sync, such auto-sync feature requests on uBO issue tra
 - (2018) [Settings are not synchronized](https://github.com/uBlockOrigin/uBlock-issues/issues/275)
 - (2021) [Feature Request: Sync uBO settings between two (or more) browsers](https://github.com/uBlockOrigin/uBlock-issues/issues/1744)
 - (2024) [My filters are not synced between different browsers connected to my Firefox account](https://github.com/uBlockOrigin/uBlock-issues/issues/3180)
+
+Hence there is no point in spamming the issue tracker by creating new duplicates over and over, discussion and sharing opinions should be continued in already existing threads, new threads will be labeled as `invalid` or `duplicate` and closed.
