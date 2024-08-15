@@ -138,6 +138,14 @@ Also, 100% compatibility all the time between uBO and AG extensions, even when u
 
 By the way, there is also ongoing discussion regarding supporting uBlock filter lists in AdGuard: [Add «uBlock Filters»](https://github.com/AdguardTeam/FiltersRegistry/issues/654).
 
+#### Block Outsider Intrusion into LAN
+
+More information in related discussions:
+- [Possibility of Blocking Requests to localhost and Reserved IP Addresses by websockets?](https://github.com/uBlockOrigin/uBlock-issues/issues/1070)
+- [Block access to 127.0.0.1/localhost and LAN address from the internet](https://github.com/uBlockOrigin/uAssets/issues/4318)
+- [Why is 0.0.0.1 blocked?](https://github.com/easylist/easylist/issues/19041)
+- [question about "Block Outsider Intrusion into LAN"](https://github.com/uBlockOrigin/uBlock-issues/discussions/3344)
+
 ***
 
 ### 3rd-party filter lists
