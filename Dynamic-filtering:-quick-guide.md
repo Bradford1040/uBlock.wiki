@@ -148,6 +148,25 @@ Furthermore, when an _allow_ rule is set for the 1st-party domain, this will com
 
 ***
 
+### Firewall filter widget
+
+Since [1.52.0](https://github.com/gorhill/uBlock/commit/c74fc6460e) there is a visual hint for filtered out rows in firewall pane, the panel squeezes a bunch of lines together when trying to filter by request type, hover over the blue filter symbol at the upper left corner and remove your filters - rows which do not match your filter are minimized. The idea is that some people might want to only see what's blocked, since it's these rows that are of interest when trying to unbreak a site.
+
+Related discussions / issues:
+- [Popup's firewall filter widget](https://github.com/uBlockOrigin/uBlock-issues/discussions/2632)
+- [[1.52.0] Squished lines in panel](https://github.com/uBlockOrigin/uBlock-issues/issues/2817)
+- [Unknown Stripped lines in the filer pannel (on Arkenfox)](https://github.com/uBlockOrigin/uBlock-issues/issues/3342)
+
+Screenshoots:
+
+![figure 13](https://private-user-images.githubusercontent.com/585534/255188827-6da80331-f262-4210-945b-212f4b503135.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM3NDAyMTQsIm5iZiI6MTcyMzczOTkxNCwicGF0aCI6Ii81ODU1MzQvMjU1MTg4ODI3LTZkYTgwMzMxLWYyNjItNDIxMC05NDViLTIxMmY0YjUwMzEzNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwODE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDgxNVQxNjM4MzRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zZjRiZjk3ZWNlOTQ4MTBjNGRlZDZlYTNlOGQwMjUyMTY3NWVlOTBiNzg5OTBiZGM0OTVjZDBlYzI5ZDRhZmJkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.kuhvbZumJRZVoe8m5wykCBP4jyjWkdCyWLKfK9WbC2A)
+
+![figure 14](https://private-user-images.githubusercontent.com/78900789/357837996-420d6d41-aa63-4da5-a88c-17b1eaa9c1d5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM3NDQyOTMsIm5iZiI6MTcyMzc0Mzk5MywicGF0aCI6Ii83ODkwMDc4OS8zNTc4Mzc5OTYtNDIwZDZkNDEtYWE2My00ZGE1LWE4OGMtMTdiMWVhYTljMWQ1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA4MTUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwODE1VDE3NDYzM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTM0MTQ2MTkzMzE3MmE5NGZjOGY4YWYzODBiYmIzZWMzMzE3YjY3Y2QxYTE3ZTU4NmM0ZTAyMjFhOWYwMjhmNWMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.KQKU2Qg6cZSw58V5iBY7pbP5-WfGxfePWy4CI59KKCQ)
+
+![figure 15](https://private-user-images.githubusercontent.com/11689349/268036837-0c0ef7dd-5a44-4c6a-8af7-111512b4d006.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM3NDQ2OTEsIm5iZiI6MTcyMzc0NDM5MSwicGF0aCI6Ii8xMTY4OTM0OS8yNjgwMzY4MzctMGMwZWY3ZGQtNWE0NC00YzZhLThhZjctMTExNTEyYjRkMDA2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA4MTUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwODE1VDE3NTMxMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVkNTQzNzVlOWI5OWJiMmYzOWUwNWEzNDcxMDdhNDg4N2Q2OGQxNTE2ZTE4MWFkZTRhNzIyMDYwYTc4MzBhYTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.S8LeGDIIuvaUdpYi21CTpkVSi2jb2nbHRcl88VKtmoU)
+
+*** 
+
 ### _My rules_ pane
 
 All the rules you create through the dynamic filtering panel will appear in the _"My rules"_ pane in the dashboard:
