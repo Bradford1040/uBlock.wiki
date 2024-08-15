@@ -146,6 +146,8 @@ More information in related discussions:
 - [Why is 0.0.0.1 blocked?](https://github.com/easylist/easylist/issues/19041)
 - [question about "Block Outsider Intrusion into LAN"](https://github.com/uBlockOrigin/uBlock-issues/discussions/3344)
 
+The discussion / issues should be continued in already existing main discussion threads, there is no point in spamming the issue tracker by creating new duplicates over and over, new threads will be labeled as `invalid` or `duplicate` and closed.
+
 ***
 
 ### 3rd-party filter lists
