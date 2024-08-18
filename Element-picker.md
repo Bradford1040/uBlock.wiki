@@ -8,7 +8,7 @@ Open the extension's popup menu and click the small "eye-dropper" icon to enter 
 
 ![eye dropper highlighted in row of tool buttons](https://user-images.githubusercontent.com/95879668/199072316-c25f97c2-b24f-4346-85e3-bd45f848bccb.png)
 
-![Element picker](https://user-images.githubusercontent.com/95879668/198896994-ea330f62-45e3-4f7a-83fe-f226abcbdfcf.png)
+![Element picker](https://github.com/user-attachments/assets/0280441c-2f35-42f4-b2f0-5fd5f32cfe5f)
 
 ### Once in element-picker mode:
 
@@ -16,9 +16,7 @@ Point and click on the element you wish to remove.
 
 After clicking on the element, a modal dialog box will appear, allowing you to select and optionally edit and create a filter to remove it.
 
-**Tip:** You can conveniently move the element picker dialog box out of the way by using the mouse to click and drag on the empty space between the _Preview_ and _Create_ buttons.
-
-![Empty Space To Move Dialog Box](https://user-images.githubusercontent.com/95879668/198899349-6eb4a1a4-e5df-404d-b60a-485113ab3ddc.png)
+**Tip:** You can conveniently move the element picker dialog box out of the way by using the mouse to click and drag the top bar.
 
 If possible, one or more network filters may get suggested, as well as a list of cosmetic filters. When you click on one of the filters, you will see what effect it will have on the web page. Also, ensure the selected filter will not remove any additional elements on the page meant to stay.
 
