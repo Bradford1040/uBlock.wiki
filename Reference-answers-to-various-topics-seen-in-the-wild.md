@@ -2,7 +2,7 @@
 
 ---
 
-- [Does uBO download filter lists at launch?](#is-a-manually-installed-ubo-better-and-more-performant)
+- [Does uBO download filter lists at launch?](#does-ubo-download-filter-lists-at-launch)
 - [Is a manually-installed uBO better and more performant?](#is-a-manually-installed-ubo-better-and-more-performant)
 - [Should I disable _"Suspend network activity until all filter lists are loaded"_ in uBO for Firefox/Firefox for Android?](#should-i-disable-suspend-network-activity-until-all-filter-lists-are-loaded-in-ubo-for-firefoxfirefox-for-android)
 - [Does uBO use service workers?](#does-ubo-use-service-workers)
@@ -29,6 +29,8 @@ uBO with the same exact configuration will behave the same whether manually-inst
 Whoever wants to argue about this can prove it using your browser's profiling tools, otherwise it's just an uninformed opinion.
 
 <sub>https://old.reddit.com/r/uBlockOrigin/comments/1b8ryuz/is_this_true/</sub>
+
+---
 
 ### Should I disable _"Suspend network activity until all filter lists are loaded"_ in uBO for Firefox/Firefox for Android?
 
