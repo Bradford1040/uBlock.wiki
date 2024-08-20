@@ -161,7 +161,7 @@ In "advanced user" mode, this panel is fully interactive and can be used for adv
 
 Refer to the [_Dynamic filtering_ documentation](./Dynamic-filtering) to learn more about the rules.
 
-After modifying the rules, you can quickly reload the page without leaving the popup by clicking on the reload button appearing in the top-right corner. Click it with <kbd>Ctrl</kbd>, <kbd>Shift</kbd> or <kbd>Cmd</kbd> (Mac) pressed to bypass browser cache.
+After modifying the rules, you can quickly reload the page without leaving the popup by clicking on the reload button appearing in the top-right corner. Click it with <kbd>Ctrl</kbd>, <kbd>Shift</kbd> or <kbd>Cmd</kbd> (Mac) pressed to bypass browser cache (also see related issue: [Dynamic Filter: 3rd party scripts not blocked if in cache](https://github.com/uBlockOrigin/uBlock-issues/issues/893)).
 
 Click the `all` cell at the top with <kbd>Ctrl</kbd> and <kbd>Shift</kbd> pressed to open the popup panel as a new browser tab, which may be useful for example to capture screenshots.
 
