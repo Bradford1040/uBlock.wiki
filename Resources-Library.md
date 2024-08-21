@@ -1440,7 +1440,7 @@ Set a local/session storage entry to a specific, allowed value. Scriptlet won't 
         - `accept`, `reject` <sup>[1.57.3b9](https://github.com/gorhill/uBlock/commit/363ad6795c6fdbc42bf9aae468f1cb81bd990ab0)</sup>
         - `accepted`, `rejected` <sup>[1.57.3b9](https://github.com/gorhill/uBlock/commit/363ad6795c6fdbc42bf9aae468f1cb81bd990ab0)</sup>
         - `allowed`, `denied` <sup>[1.59.1b5](https://github.com/gorhill/uBlock/commit/41c2258f91)</sup>
-        -  all letter values from [`set-cookie`](https://github.com/uBlockOrigin/uBlock-issues/wiki/Resources-Library/_edit#set-cookiejs-) <sup> 1.59.1b5 ([79e10323ad](https://github.com/gorhill/uBlock/commit/79e10323ad))</sup>
+        -  all letter values from [`set-cookie`]([set-cookie](#set-cookiejs-)) <sup> 1.59.1b5 ([79e10323ad](https://github.com/gorhill/uBlock/commit/79e10323ad))</sup>
         - `{}`: empty object
         - `[]`: empty array
         - `""`
