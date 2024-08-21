@@ -20,4 +20,4 @@ Ultimately whether uBOL is an acceptable alternative to uBO is up to you, it's n
 
 ### Will development of uBO continue?
 
-Yes, there are other browsers which are **not** deprecating Manifest v2, e.g. [Firefox](https://www.mozilla.org/firefox/).
+Yes, there are other browsers which are not deprecating Manifest v2, e.g. [Firefox](https://blog.mozilla.org/addons/2024/03/13/manifest-v3-manifest-v2-march-2024-update/).
