@@ -884,7 +884,7 @@ To remove query parameters from the URL of network requests -- see also [AG's `r
 
 `removeparam` is a modifier option (like `csp`) in that it does not cause a network request to be blocked but rather becomes modified before being emitted.
 
-`removeparam` must be assigned a value. This value will determine which exact parameter from a query string will get removed:
+`removeparam` can be assigned a value. This value will determine which exact parameter from a query string will get removed:
 
 ```adb
 *$removeparam=utm_source
@@ -899,6 +899,12 @@ The value assigned to `removeparam` can be a literal regular expression, in whic
 ```
 
 The above filter will remove all query parameters whose name starts with `utm_`, regardless of their value. When using a literal regular expression, it gets tested against each query parameter name-value pair assembled into a single string as `name=value`.
+
+If no values are assigned, all query parameters on a given site will be removed:
+
+```adb
+||example.org^$removeparam
+```
 
 Poorly crafted `removeparam` filters can have harmful effects on performance. Experienced filter authors need to understand how to create optimal filters.
 
