@@ -1,3 +1,8 @@
+### 2024
+
+* "Ad Blockers & Online Privacy: A Comparative Analysis of Privacy Enhancing Technologies (PET)"
+  * https://www.scirp.org/journal/paperinformation?paperid=133505
+
 ### 2023
 
 * "Defining “Broken”: User Experiences and Remediation Tactics When
