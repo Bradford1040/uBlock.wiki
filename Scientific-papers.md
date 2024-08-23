@@ -31,6 +31,8 @@ Ad-Blocking or Tracking-Protection Tools Break a Website’s User Experience"
 
 ### 2020
 
+* "Enhancing System Transparency, Trust, and Privacy with Internet Measurement"
+  * https://benvds.com/papers/dissertation.pdf
 * "Characterizing CNAME Cloaking-Based Tracking on the Web"
   * https://tma.ifip.org/2020/wp-content/uploads/sites/9/2020/06/tma2020-camera-paper66.pdf
 * "Demystifying content-blockers: A large scale study of actual performance gains"
