@@ -23,7 +23,7 @@
 - [trusted-click-element](#trusted-click-elementjs-) [Trusted]
 - [set-constant](#set-constantjs-) _(set)_
 - [trusted-set-constant](#trusted-set-constantjs-) _(trusted-set)_ [Trusted]
-- [trusted-suppress-native-method](#trusted-suppress-native-methodjs-) _(trusted-set)_ [Trusted]
+- [trusted-suppress-native-method](#trusted-suppress-native-methodjs-) [Trusted]
 - [set-cookie](#set-cookiejs-)
 - [trusted-set-cookie](#trusted-set-cookiejs-) [Trusted]
 - [remove-cookie](#remove-cookiejs-) _(cookie-remover)_
