@@ -25,3 +25,5 @@
 - [Static filter parser checklist](https://github.com/gorhill/uBlock/blob/master/docs/tests/static-filtering-parser-checklist.txt)
 - [Page load speed](http://www.raymondhill.net/ublock/pageloadspeed.html)
 - [HAR parser: find out what is NOT blocked](http://raymondhill.net/httpsb/har-parser.html)
+- [Tool to directly evaluate static network filtering engine](https://github.com/gorhill/uBlock/commit/b7ed3b45ed)  
+(aka [Test domain against filter lists in extension](https://github.com/uBlockOrigin/uBlock-issues/issues/3362))
