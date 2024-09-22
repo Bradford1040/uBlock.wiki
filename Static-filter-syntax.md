@@ -350,6 +350,8 @@ Equivalent to `stylesheet` [option](https://help.eyeo.com/en/adblockplus/how-to-
 
 #### `cname`
 
+<sup>Framework compatibility: Firefox MV2-only</sup>
+
 New in [1.26.0](https://github.com/gorhill/uBlock/commit/c3bc2c741d61db3e99b313835c2ae34a4a008359).
 
 When used in an exception filter, it will bypass blocking CNAME uncloaked requests for the current (specified) document.
@@ -573,6 +575,8 @@ Disable inline font tags in the main page via CSP: `||example.com^$inline-font`.
 
 #### `ipaddress`
 
+<sup>Framework compatibility: MV2-only</sup>
+
 New in 1.60.0.
 
 The purpose is to block according to the IP address of a network request. 
@@ -721,6 +725,8 @@ Specific cosmetic filters apply only to pages in domains specified in the filter
 
 #### `strict1p`
 
+<sup>Framework compatibility: MV2-only</sup>
+
 New in [1.32.0](https://github.com/gorhill/uBlock/commit/bde3164eb445a4e74acca303ec9fa07f82ba1b1c).
 
 Strict first-party request.
@@ -740,6 +746,8 @@ For example:
 ***
 
 #### `strict3p`
+
+<sup>Framework compatibility: MV2-only</sup>
 
 New in [1.32.0](https://github.com/gorhill/uBlock/commit/bde3164eb445a4e74acca303ec9fa07f82ba1b1c).
 
@@ -906,6 +914,8 @@ Available since [1.4.0](https://github.com/gorhill/uBlock/releases/tag/1.4.0).
 
 #### `redirect-rule`
 
+<sup>Framework compatibility: MV2-only</sup>
+
 Allows creating standalone redirect directives, without an implicit blocking filter.
 
 For example, consider the following filter:
@@ -927,6 +937,8 @@ Available since [1.22.0](https://github.com/gorhill/uBlock/releases/tag/1.22.0).
 ***
 
 #### `removeparam`
+
+<sup>Framework compatibility: MV2: full, MV3: partial</sup>
 
 New in [1.32.0](https://github.com/gorhill/uBlock/commit/1e2eb037e5b4754feb4a40519951b3e7a73d545d).
 
@@ -966,6 +978,8 @@ See also: [Filter Performance](./Filter-Performance#removeparam-modifier)
 
 #### `replace`
 
+<sup>Framework compatibility: Firefox MV2-only</sup>
+
 New in [1.53.1b3](https://github.com/gorhill/uBlock/commit/7c3e060c01).
 
 Can only be used in a trusted-source origin.
@@ -998,6 +1012,8 @@ Renamed in [1.54.1b8](https://github.com/gorhill/uBlock/commit/cdc5e89f52242f465
 ***
 
 #### `urlskip`
+
+<sup>Framework compatibility: MV2-only</sup>
 
 New in 1.60.0.
 
