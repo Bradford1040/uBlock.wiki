@@ -103,9 +103,10 @@
 - `noop-0.1s.mp3`
 - `noop-0.5s.mp3`
 - `noop-1s.mp4`
-- ``
-- ``
-- ``
+- `noop-vast2.xml` <sup>[1.59.1b6](https://github.com/gorhill/uBlock/commit/59a9a43a83)</sup>
+- `noop-vast3.xml` <sup>[1.59.1b6](https://github.com/gorhill/uBlock/commit/59a9a43a83)</sup>
+- `noop-vast4.xml` <sup>[1.59.1b6](https://github.com/gorhill/uBlock/commit/59a9a43a83)</sup>
+- `noop-vmap1.xml` <sup>[1.33](https://github.com/gorhill/uBlock/commit/1669d122df581146a1e67e912ed365a5983bb405)</sup>
 - `none`
 - `click2load.html`
 
