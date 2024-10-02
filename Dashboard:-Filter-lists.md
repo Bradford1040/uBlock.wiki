@@ -17,7 +17,7 @@ If you remove filter lists, keeping the _uBlock filters_ is strongly recommended
 
 The likelihood of page breakage increases with more filter lists added. When this issue occurs, you should report it to the maintainers of the corresponding filter list or create an exception filter to fix it for yourself.
 
-![Filter lists pane](https://user-images.githubusercontent.com/124740436/235392297-c4fc6290-73a6-4a70-96a9-3f6a7683f21d.png)
+![Filter lists pane](https://github.com/user-attachments/assets/1879fc88-09bc-4de4-9e2f-3834a6ab396a)
 
 ---
 
