@@ -90,7 +90,7 @@ Related issues:
 - [Prevent videos from playing automatically](https://github.com/uBlockOrigin/uBlock-issues/issues/3394)  
 - https://github.com/uBlockOrigin/uAssets/discussions/25007
 
-Keep in mind that Firefox, unlike Chrome, has already built-in native "no autoplay" functionality: https://support.mozilla.org/en-US/kb/block-autoplay, hence the uBO's "no autoplay" feature is most desired in Chrome.
+Keep in mind that Firefox, unlike Chrome, has already built-in native "no autoplay" functionality: https://support.mozilla.org/en-US/kb/block-autoplay, hence the uBO's "no autoplay" feature is most desired in Chrome. Other way on Chrome is to use [AutoplayStopper](https://chromewebstore.google.com/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) extension. Another alternative way, which works on Chrome & Firefox, is to use uBO's [click2load](./Resources-Library#available-resources) functionality.
 
 ***
 
