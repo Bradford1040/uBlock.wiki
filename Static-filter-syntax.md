@@ -1140,7 +1140,7 @@ Related issues:
 <details><summary>Technical notes</summary>
 
 First commit in [1.59.1b22](https://github.com/gorhill/uBlock/commit/266ec4894b).  
-Last commit in [1.60.1rc0](https://github.com/gorhill/uBlock/commit/d04dc4c767721fb13d91a67cb62ecad9b9219103).
+Last commit in [1.60.1rc1](https://github.com/gorhill/uBlock/commit/20b54185fac6f56ea871cc81554ee7ce8521d606).
 
 </details>
 
