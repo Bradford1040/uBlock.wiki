@@ -106,7 +106,7 @@ The report icon is available only when uBO is enabled on a given site.
 
 #### Open the logger
 
-Click the _list_ icon to open the [logger](./The-logger) in a separate tab. This allows you to inspect real-time network traffic within the browser.
+Click the _list_ icon to open the [logger](./The-logger) in a separate tab. This allows you to inspect real-time network traffic, DOM elements cosmetic filtering, scriptlets injection and so on, within the browser.
 
 Tip: press the <kbd>Shift</kbd> key while clicking the icon to toggle between opening the logger in a separate window or a separate tab. uBO will remember that setting when you open the logger without the <kbd>Shift</kbd> key.
 
