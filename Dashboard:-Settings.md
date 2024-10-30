@@ -134,7 +134,7 @@ In some edge cases, it might be necessary to disable this setting to prevent net
 
 ### Theme
 
-Allows choosing between light and dark interface themes. The "auto" option will adapt to the theme selected in the browser.
+Allows choosing between light and dark interface themes. The "auto" option will adapt to the theme selected in the browser. Related discussions: [Dark Mode support](https://github.com/uBlockOrigin/uBlock-issues/issues/401) + [Dark UI](https://github.com/uBlockOrigin/uBlock-issues/discussions/1963).
 
 ### Custom accent color
 
