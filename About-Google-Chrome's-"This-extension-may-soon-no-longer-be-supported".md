@@ -18,13 +18,15 @@ Manifest v2 uBO will not be automatically replaced by Manifest v3 uBOL. uBOL is 
 
 Ultimately whether uBOL is an acceptable alternative to uBO is up to you, it's not a choice that will be made for you.
 
-There also exists a related helpful discussion regarding an official way to extend Manifest v2 support in Chrome up to June 2025 via `ExtensionManifestV2Availability` policy: [Chrome Web Store migration plan?](https://github.com/uBlockOrigin/uBlock-issues/discussions/2977).
-
-Other important discussions regarding uBO, uBOL and Manifest v2 & v3: 
-- [Chrome extension manifest v3 proposal](https://github.com/uBlockOrigin/uBlock-issues/issues/338)
-- [uBO Minus/Lite discussion](https://github.com/uBlockOrigin/uBlock-issues/discussions/2261)
-- ["This extension may soon no longer be supported"](https://github.com/uBlockOrigin/uBlock-issues/issues/3309)
-
 ### Will development of uBO continue?
 
 Yes, there are other browsers which are not deprecating Manifest v2, e.g. [Firefox](https://blog.mozilla.org/addons/2024/03/13/manifest-v3-manifest-v2-march-2024-update/).
+
+### Links
+
+There also exists a related helpful discussion regarding an official way to extend Manifest v2 support in Chrome up to June 2025 via `ExtensionManifestV2Availability` policy: [Chrome Web Store migration plan?](https://github.com/uBlockOrigin/uBlock-issues/discussions/2977#discussioncomment-8134456).
+
+Other notable discussions regarding uBO, uBOL and Manifest v2 & v3: 
+- [Chrome extension manifest v3 proposal](https://github.com/uBlockOrigin/uBlock-issues/issues/338)
+- [uBO Minus/Lite discussion](https://github.com/uBlockOrigin/uBlock-issues/discussions/2261)
+- ["This extension may soon no longer be supported"](https://github.com/uBlockOrigin/uBlock-issues/issues/3309)
