@@ -616,8 +616,8 @@ Exclusions `~` and `|` operators are not supported, e.g. `ipaddress=~192.168.1.1
 ```
 
 but the above solution is not perfect:
-- the first above filter doesn't match/exclude `95.216.7.22y` where `y` is any digit, for example `95.216.7.228`
-- the second above filter even worse: doesn't match/exclude: `x95.216.7.22y` where `x` and/or `y` is any digit, for example `195.216.7.22` or `95.216.7.221` or `195.216.7.221`.
+- the first above filter doesn't match/include `95.216.7.22y` where `y` is any digit, for example `95.216.7.228`
+- the second above filter even worse: doesn't match/include: `x95.216.7.22y` where `x` and/or `y` is any digit, for example `195.216.7.22` or `95.216.7.221` or `195.216.7.221`.
 
 But still some users might find them useful.
 
