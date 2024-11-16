@@ -538,9 +538,35 @@ Also see:
 
 New in [1.51.1rc1](https://github.com/gorhill/uBlock/commit/749cec0f095f659d6c0b90eb89b729e9deb07c87)
 
+Removes specified properties from the JSON response of a fetch call.
+
+Syntax:
+
+```
+...##+js(json-prune-fetch-response, prune paths [, needle paths [, ...varargs ]])
+```
+
+For parameters, see: [json-prune](#json-prunejs-)
+
+Except that the `stack` parameter is treated as a vararg.
+
+Tokens:
+
+ - "propsToMatch": string of space-separated properties to match; possible props:
+    - string or regular expression for matching the URL passed to fetch call;
+    - colon-separated pairs `name:value` where
+        - `name` is [`init` option name](https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/fetch#parameters)
+        - `value` is string or regular expression for matching the value of the option passed to fetch call.  
+ - "stackToMatch": string or regular expression that must match the current function call stack trace. Prepend pattern with `!` to test for unmatched patterns in stack trace.
+
+Examples:
+```adblock
+tumblr.com##+js(json-prune-fetch-response, response.timeline.elements.[-].advertiserId, , propsToMatch, url:/api/v2/tabs/for_you)
+nbc.com##+js(json-prune-fetch-response, avails, , propsToMatch, amazonaws.com)
+```
+
 Also see: [AdGuard `json-prune-fetch-response`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#json-prune-fetch-response)
 
-[Documentation to be completed]
 
 ***
 
@@ -548,10 +574,18 @@ Also see: [AdGuard `json-prune-fetch-response`](https://github.com/AdguardTeam/S
 
 New in [1.51.1rc3](https://github.com/gorhill/uBlock/commit/3152896d428c54c76cfd66c3da110bd4d6506cbc)
 
+Removes specified properties from the JSON response of a `XMLHttpRequest` call.
+
+For usage, see: [json-prune-fetch-response](#json-prune-fetch-responsejs-)
+
+Example:
+```adblock
+www.facebook.com##+js(json-prune-xhr-response, data.viewer.instream_video_ads data.scrubber, , propsToMatch, /api/graphql)
+```
+
 Also see: 
 [AdGuard `json-prune-xhr-response`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#json-prune-xhr-response)
 
-[Documentation to be completed]
 
 ***
 
@@ -697,9 +731,14 @@ See also:
 
 New in [1.51.1rc3](https://github.com/gorhill/uBlock/commit/3152896d428c54c76cfd66c3da110bd4d6506cbc)
 
-Also see: [AdGuard `trusted-replace-xhr-response`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-trusted-scriptlets.md#trusted-replace-xhr-response)
+Replaces response text content of `xhr` requests if all given parameters match.
 
-[Documentation to be completed]
+For usage, see: [trusted-replace-fetch-response](#trusted-replace-fetch-responsejs-)
+
+Example:
+- `in-jpn.com##+js(trusted-replace-xhr-response, /.*/, , pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?)`
+
+Also see: [AdGuard `trusted-replace-xhr-response`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-trusted-scriptlets.md#trusted-replace-xhr-response)
 
 ***
 
@@ -709,7 +748,7 @@ Also see: [AdGuard `trusted-replace-xhr-response`](https://github.com/AdguardTea
 
 New in [1.51.1b8](https://github.com/gorhill/uBlock/commit/82a7d11f78).
 
-Replaces response text content of fetch requests if all given parameters match.
+Replaces response text content of `fetch` requests if all given parameters match.
 
 Parameters:
  - required, argument for matching contents of `responseText` that should be replaced. Possible values:
@@ -728,6 +767,7 @@ Tokens:
     - `match`: log only when there is a match
     - `nomatch`: log only when there is no match
     - `all`: log unconditionally
+ - `includes, pattern`: replace only if `pattern` match in the text response. Can be a plain string or a regex. <sup>[1.58.1b6](https://github.com/gorhill/uBlock/commit/9072772f6134d80b4cfa4b90a10c624810a781fc)</sup>
 
 Scriptlet does nothing if response body can't be converted to text.
 
