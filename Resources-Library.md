@@ -1,5 +1,5 @@
 
- - Current RAW version of Resources can be found in [scriptlets.js file ↪](https://github.com/gorhill/uBlock/blob/master/assets/resources/scriptlets.js) and [web_accessible_resources directory ↪](https://github.com/gorhill/uBlock/tree/master/src/web_accessible_resources)
+ - Current RAW version of Resources can be found in files inside [src/js/scriptlets/ directory ↪](https://github.com/gorhill/uBlock/tree/master/src/js/scriptlets) and [src/web_accessible_resources directory ↪](https://github.com/gorhill/uBlock/tree/master/src/web_accessible_resources)
  - [General purpose scriptlets](#general-purpose-scriptlets)
  - [Defuser scriptlets](#defuser-scriptlets)
  - [Empty redirect resources](#empty-redirect-resources)
