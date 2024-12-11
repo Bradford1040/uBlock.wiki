@@ -1028,7 +1028,7 @@ Renamed in [1.54.1b8](https://github.com/gorhill/uBlock/commit/cdc5e89f52242f465
 
 #### `urlskip`
 
-<sup>Framework compatibility: MV2-only</sup>
+<sup>Framework compatibility: MV2: full support; MV3: partial support</sup>
 
 New in 1.60.0.
 
