@@ -11,7 +11,7 @@
     - [Specific pattern](#specific-pattern)
     - [Regular expression](#regular-expression)
  - [Disable filtering on YouTube channel](#disable-filtering-on-youtube-channel)
- - [Disabling filtering by default (blocklist mode)](#disabling-filtering-by-default)
+ - [Disabling filtering by default (blocklist mode)](#disabling-filtering-on-all-websites-by-default)
  - [Other details](#other-details)
 
 ***
