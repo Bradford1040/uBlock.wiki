@@ -73,7 +73,12 @@ Given that trusted site directives dictate where uBO should be completely disabl
 
 ### Disable filtering on YouTube channel
 
-There are two ways to do this:
+Currently, there is no solution that works with uBO.
+
+Only way is to disable filtering in uBO and use some specialized add-on.
+
+<details>
+<summary>Discontinued solutions</summary>
 
 1. By [browser extension](https://github.com/x0a/YouTube-Channel-Whitelist-for-uBlock-Origin#youtube-channel-whitelist-for-ublock-origin).
 
@@ -81,6 +86,8 @@ There are two ways to do this:
 2. Using one of the [user scripts from Greasy Fork](https://greasyfork.org/en/scripts?q=YouTube+whitelist+channels+in+uBlock+Origin&sort=updated) based on [YouTube - whitelist channels in uBlock Origin](https://greasyfork.org/en/scripts/13226-youtube-whitelist-channels-in-ublock-origin).
 
 	Simple, with clearly visible code, but can be outdated. Someone posted instructions on Reddit, it was years ago, but explains few things: ["Any way to whitelist certain youtube channels?"](https://www.reddit.com/r/ublock/comments/4x4jol/any_way_to_whitelist_certain_youtube_channels/).
+
+</details>
 
 **Warning!** These are third party tools, I can't vouch for them, you will have to find out for yourself whether they work.
 
