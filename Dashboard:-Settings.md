@@ -156,7 +156,12 @@ Turns off the popup bubbles with text descriptions when hovering the mouse curso
 
 ## Default behavior
 
-Please see: ["Per site switches"](./Per-site-switches)
+Please see: ["Per site switches"](./Per-site-switches):
+
+- [No cosmetic filtering](./Per-site-switches#no-cosmetic-filtering)
+- [No large media elements](./Per-site-switches#no-large-media-elements)
+- [No remote fonts](./Per-site-switches#no-remote-fonts)
+- [No scripting](./Per-site-switches#no-scripting)
 
 ***
 
