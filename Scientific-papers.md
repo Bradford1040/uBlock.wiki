@@ -2,8 +2,8 @@
 
 * "Privacy vs. Profit: The Impact of Google's Manifest Version 3 (MV3) Update on Ad Blocker Effectiveness"
   * https://arxiv.org/abs/2503.01000
-* "Computer Power Consumption while using Ad-Blocker on a System with AI Accelerators"
-  * https://ej-compute.org/index.php/compute/article/view/144
+* "Impact of ad blockers on computer power consumption: a comparative analysis of browser ad on and built-in browsers feature"
+  * https://research.library.mun.ca/16818/
 
 ### 2024
 
