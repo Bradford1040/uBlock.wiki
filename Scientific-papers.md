@@ -71,6 +71,7 @@ Ad-Blocking or Tracking-Protection Tools Break a Website’s User Experience"
 
 - DebugBear Blog: ["How Do Chrome Extensions Impact Website Performance In 2024?"](https://www.debugbear.com/blog/chrome-extensions-website-performance)
     - ["The Impact of ad blocking on website performance"](https://www.debugbear.com/blog/chrome-extensions-website-performance#the-impact-of-ad-blocking-on-website-performance)
+- Who is Tracking You? ["Effects of Privacy Browser Settings and Plugins On Web-Tracking"](https://whoistrackingyou.com/blog/ad_blocking)
 
 ### 2022
 
