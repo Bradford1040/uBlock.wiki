@@ -1,7 +1,7 @@
 ### 2025
 
 * "Computer Power Consumption while using Ad-Blocker on a System with AI Accelerators"
-  * https://ej-compute.org/index.php/compute/article/view/144/119
+  * https://ej-compute.org/index.php/compute/article/view/144
 
 ### 2024
 
