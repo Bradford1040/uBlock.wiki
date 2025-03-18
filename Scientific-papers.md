@@ -1,3 +1,8 @@
+### 2025
+
+* "Computer Power Consumption while using Ad-Blocker on a System with AI Accelerators"
+  * https://ej-compute.org/index.php/compute/article/view/144/119
+
 ### 2024
 
 * "Ad Blockers & Online Privacy: A Comparative Analysis of Privacy Enhancing Technologies (PET)"
