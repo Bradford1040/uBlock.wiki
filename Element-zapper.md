@@ -16,8 +16,9 @@ Additionally, depending on what element you are zapping, the element zapper will
 
 ### Once you enter the "element-zapper mode":
 
-- Highlighting and clicking an element will remove it from the web page and exit element zapper mode.
-    - Press the <kbd>Shift</kbd> key while clicking if you do not want to exit element zapper mode.
+- New in [1.63.0](https://github.com/gorhill/uBlock/commit/4aebdbb0a9ce9708e2ebbcc2bd0baa29eaf36abd) - there is an "X" button in bottom right corner, to close element zapper
+- Highlighting and clicking an element will remove it from the web page.
+    - Before 1.63.0 - press the <kbd>Shift</kbd> key while clicking if you do not want to exit element zapper mode.
 - Highlighting an element and then pressing the <kbd>Delete</kbd> key will remove it from the web page without quitting the element zapper mode.
 - Pressing the <kbd>Esc</kbd> key will exit element zapper mode.
 
