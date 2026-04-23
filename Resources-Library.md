@@ -79,6 +79,8 @@
 - [prevent-refresh](#prevent-refreshjs-) _(refresh-defuser)_
 - [overlay-buster](#overlay-busterjs-)
 - [alert-buster](#alert-busterjs-)
+- [json-edit](#json-editjs-)
+- [trusted-json-edit](#trusted-json-editjs-)
 
 ***
 
@@ -2071,8 +2073,29 @@ Experimental, gets rid of overlay dialogs, works for ~30s after page load. Prefe
 ### alert-buster.js [↪](https://github.com/gorhill/uBlock/blob/a94df7f3b27080ae2dcb3b914ace39c0c294d2f6/assets/resources/scriptlets.js#L691)
 Disables [_`alert()`_](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert) dialog boxes by redirecting messages to console.
 
+***
+
+### json-edit.js [↪](https://github.com/gorhill/uBlock/blob/7a5dc82d2264fe4eababcda0004af4187dc68a7e/src/js/resources/json-edit.js#L129)
+
+New in [1.63.3b4](https://github.com/gorhill/uBlock/commit/b18daa53aaa7c1cbe4f6d9acb09e8a165a3562c9#diff-faf9ca1fc06df06407584c4560e15b2472c1ced08133ad052c6797ef1560d206)
+
+Edit object generated through JSON.parse(). Properties can only be removed.
+
+Parameters:
+- required, A uBO-flavored JSONPath query.
 
 ***
+
+### trusted-json-edit.js [↪](https://github.com/gorhill/uBlock/blob/7a5dc82d2264fe4eababcda0004af4187dc68a7e/src/js/resources/json-edit.js#L152)
+
+#### _Trusted scriptlet_
+
+New in [1.63.3b4](https://github.com/gorhill/uBlock/commit/b18daa53aaa7c1cbe4f6d9acb09e8a165a3562c9#diff-faf9ca1fc06df06407584c4560e15b2472c1ced08133ad052c6797ef1560d206)
+
+Edit object generated through JSON.parse(). Properties can be assigned new values.
+
+Parameters:
+- required, A uBO-flavored JSONPath query.
 
 ## Defuser scriptlets
 
