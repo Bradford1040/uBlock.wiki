@@ -201,6 +201,7 @@ uBO extends ABP filter syntax.
 - [$strict1p](#strict1p)
 - [$strict3p](#strict3p)
 - [$to](#to)
+- [$top](#top)
 - ~~$webrtc~~ `example.com##+js(nowebrtc)`
 - [$websocket](https://help.adblockplus.org/hc/en-us/articles/360062733293#options)
 - [$xhr](#xhr) _($xmlhttprequest)_
@@ -810,6 +811,22 @@ Regex-based domain values can be negated just like plain or entity-based values:
 `*$to=~/regex.../`
 
 See also: [`denyallow`](#denyallow), [`from`](#from)
+
+***
+
+#### `top`
+
+New in [1.70.1b5](https://github.com/gorhill/uBlock/commit/aebc108e3621f5ba507075add7d280a8fa149318).
+
+Related issue: [uBlockOrigin/uAssets#17807](https://github.com/uBlockOrigin/uAssets/issues/17807#issuecomment-1806971916).
+
+Restrict the filter to be applied only when the specified domain(s) match(es) the top context. The top context is typically the URL in the address bar of your browser.
+
+This option also gives uBO's static network filtering engine an equivalent of DNR's [`topDomains`](https://developer.chrome.com/docs/extensions/reference/declarativeNetRequest/#property-RuleCondition-topDomains) and [`excludedTopDomains`](https://developer.chrome.com/docs/extensions/reference/declarativeNetRequest/#property-RuleCondition-excludedTopDomains).
+
+Example:
+
+    *$generichide,top=example.com
 
 ***
 
