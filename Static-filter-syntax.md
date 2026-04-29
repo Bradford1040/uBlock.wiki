@@ -824,9 +824,9 @@ Restrict the filter to be applied only when the specified domain(s) match(es) th
 
 This option also gives uBO's static network filtering engine an equivalent of DNR's [`topDomains`](https://developer.chrome.com/docs/extensions/reference/declarativeNetRequest/#property-RuleCondition-topDomains) and [`excludedTopDomains`](https://developer.chrome.com/docs/extensions/reference/declarativeNetRequest/#property-RuleCondition-excludedTopDomains).
 
-Example:
+Example, disable generic cosmetic filtering in all embedded contexts (direct and indirect) when hostname of the web page matches `example.com`:
 
-    *$generichide,top=example.com
+    @@*$generichide,top=example.com
 
 ***
 
