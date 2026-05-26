@@ -162,7 +162,7 @@
    - by default, scriptlets will print out only calls and informations related to their orders and targets,  
 to log _all_ calls without defusing any of them, a scriptlet without parameters can be used, example: `wikipedia.org##+js(aeld)`
    - related discussions: [uBlockOrigin/uAssets/discussions/17907](https://github.com/uBlockOrigin/uAssets/discussions/17907) and [uBlockOrigin/uBlock-issues/discussions/3096](https://github.com/uBlockOrigin/uBlock-issues/discussions/3096)
-- The only filter lists deemed from a "trusted source" are uBO-specific filter lists (i.e. "uBlock filters -- ..."). The user's own filters from "My filters" are trusted only in the **dev build** of uBO. This behaviour can be overridden with the advanced setting `trustedListPrefixes`.
+- The only filter lists deemed from a "trusted source" are uBO-specific filter lists (i.e. "uBlock filters -- ..."). The user's own filters from "My filters" are trusted only if "Allow custom filters requiring trust" is checked or in the **dev build** of uBO. This behaviour can be overridden with the advanced setting `trustedListPrefixes`.
 - Tokens are parameters which modify the behavior of a scriptlet, they must be used after the required and optional parameters.
 
 ***
