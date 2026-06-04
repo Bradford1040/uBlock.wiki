@@ -1416,16 +1416,16 @@ Clicks elements on webpages. Can target single or multiple elements in a sequenc
 
 Parameters:
 
-- required, a list of css selector(s). Multiple selectors must be quoted. Use `>>>` to select elements inside shadow root. (New in [1.54.1b3](https://github.com/gorhill/uBlock/commit/941077a25c))
+- required, a list of comma-separated directives to process from left to right. Each directive can be:
+    - a selector directive: a directive which provide information on which element to click in the web page.
+        - A directive prefixed with `when-visible:` means that a matching element must be clicked only once it becomes visible.
+        - A directive prefixed with `xpath:` means that instead of a plain CSS selector, the rest of the directive is an xpath expression, to be used to lookup a matching element.
+        - Use `>>>` to select elements inside shadow root. (New in [1.54.1b3](https://github.com/gorhill/uBlock/commit/941077a25c))
+    - An integer: a delay in milliseconds to wait for the next directive to be processed.
 - optional, Extramatch: conditions for the clicking to occur, cookies and localStorage are matched using the format `name:key[=value]` where the value is optional. Multiple conditions can be separated by comma. Prefix with `!` to only click if the cookie/localStorage item does not exist. Supported names: <sup>[1.55.1b12](https://github.com/gorhill/uBlock/commit/45e62c939f)</sup>
     - `cookie`: test string or regex against cookies
     - `localStorage`: test string or regex against localStorage
 - optional, delay in ms how long the scriptlet will postphone the execution
-
-Tokens:
-
-~~`log, 1`~~: This will cause the scriptlet to output information at the console, useful as a debugging tool for filter authors  
-(deprecated, read about [the new method](#general-purpose-scriptlets) of logging scriptlets)
 
 Examples:
 
@@ -1435,6 +1435,8 @@ Examples:
 * `example.com##+js(trusted-click-element, #cmp-btn-accept, , 500)`
 * `example.com##+js(trusted-click-element, #cmp-btn-accept, !cookie:/^gpt_ppid[^=]+=/, 5000)`
 * `example.com##+js(trusted-click-element, button[name="agree"], 'cookie:cmpconsent, localStorage:promo=yes')`
+* `example.com##+js(trusted-click-element, when-visible:button.reject-all)`
+* `example.com##+js(trusted-click-element, 'xpath://*[@role="dialog"]//button[.//text()="Reject"]')`
 
 Also see:
 - [AdGuard `trusted-click-element`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-trusted-scriptlets.md#trusted-click-element)
