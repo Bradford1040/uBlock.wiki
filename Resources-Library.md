@@ -79,8 +79,7 @@
 - [prevent-refresh](#prevent-refreshjs-) _(refresh-defuser)_
 - [overlay-buster](#overlay-busterjs-)
 - [alert-buster](#alert-busterjs-)
-- [json-edit](#json-editjs-)
-- [trusted-json-edit](#trusted-json-editjs-)
+- [`edit`-suite-of-scriptlets](#edit-suite-of-scriptlets)
 
 ***
 
@@ -2077,31 +2076,110 @@ Disables [_`alert()`_](https://developer.mozilla.org/en-US/docs/Web/API/Window/a
 
 ***
 
-### json-edit.js [↪](https://github.com/gorhill/uBlock/blob/7a5dc82d2264fe4eababcda0004af4187dc68a7e/src/js/resources/json-edit.js#L129)
+### `edit`-suite of scriptlets
 
-New in [1.63.3b4](https://github.com/gorhill/uBlock/commit/b18daa53aaa7c1cbe4f6d9acb09e8a165a3562c9#diff-faf9ca1fc06df06407584c4560e15b2472c1ced08133ad052c6797ef1560d206)
+All the `edit`-related scriptlets below rely on using [uBO-flavored JSONPath](./uBO-flavored-JSONPath) queries. These scriptlets are used to remove properties from inbound, outbound, or looked up objects in various contexts.
+
+All these scriptlets have a `trusted-[name of the scriptlet]` version, which allows to change the value of properties looked up by the specified JSONPath. The non-trusted version can only cause looked up properties to be removed.
+
+#### `edit-outbound-object`
+
+Prune properties from an object returned by a specific method.
+
+Parameters:
+- Required, property chain of the method to trap.
+- Required, a uBO-flavored JSONPath query.
+
+#### `edit-inbound-object`
+
+Prune properties from an object passed as argument to a specific method.
+
+Parameters:
+- Required, property chain of the method to trap.
+- Required, the 0-based position of the argument to edit. Use negative integer for position relative to the end
+- Required, a uBO-flavored JSONPath query.
+
+#### `edit-this-object`
+
+Prune properties from an object through one of the object's own method.
+
+Parameters:
+- Required, property chain of the method to trap.
+- Required, a uBO-flavored JSONPath query.
+
+#### `edit-element-object`
+
+Prune properties of one or more elements matching a specific selector.
+
+Parameters:
+- Required, the selector used to locate the elements on which the JSONPath query will be applied.
+- Required, a uBO-flavored JSONPath query.
+- Optional, a time in milliseconds after which the scriplet will stop trying to find matching elements.
+ 
+#### `json-edit`
 
 Edit object generated through JSON.parse(). Properties can only be removed.
 
 Parameters:
-- required, A uBO-flavored JSONPath query.
+- required, a uBO-flavored JSONPath query.
+
+#### `json-edit-xhr-response`
+
+Edit the object fetched through a XHR instance.
+
+Parameters:
+- Required, a uBO-flavored JSONPath query.
+- Optional, varags (name: value):
+    - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
+
+#### `json-edit-xhr-request`
+
+Edit the object sent as the body in a XHR instance.
+
+Parameters:
+- Required, a uBO-flavored JSONPath query.
+- Optional, varags (name: value):
+    - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
+
+#### `json-edit-fetch-response`
+
+Edit the object fetched through the fetch API.
+
+Parameters:
+- Required, a uBO-flavored JSONPath query.
+- Optional, varags (name: value):
+    - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
+
+#### `json-edit-fetch-request`
+
+Edit the request body sent through the fetch API.
+
+Parameters:
+- Required, a uBO-flavored JSONPath query.
+- Optional, varags (name: value):
+    - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
+
+#### `jsonl-edit-xhr-response`
+
+Edit the objects found in a JSONL resource fetched through a XHR instance.
+
+Parameters:
+- Required, a uBO-flavored JSONPath query.
+- Optional, varags (name: value):
+    - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
+
+#### `jsonl-edit-fetch-response`
+
+Edit the objects found in a JSONL resource fetched through the fetch API.
+
+Parameters:
+- Required, a uBO-flavored JSONPath query.
+- Optional, varags (name: value):
+    - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
 
 ***
 
-### trusted-json-edit.js [↪](https://github.com/gorhill/uBlock/blob/7a5dc82d2264fe4eababcda0004af4187dc68a7e/src/js/resources/json-edit.js#L152)
-
-#### _Trusted scriptlet_
-
-New in [1.63.3b4](https://github.com/gorhill/uBlock/commit/b18daa53aaa7c1cbe4f6d9acb09e8a165a3562c9#diff-faf9ca1fc06df06407584c4560e15b2472c1ced08133ad052c6797ef1560d206)
-
-Edit object generated through JSON.parse(). Properties can be assigned new values.
-
-Parameters:
-- required, A uBO-flavored JSONPath query.
-
 ## Defuser scriptlets
-
-
 
 ### ampproject_v0.js /
 ### ~ampproject.org/v0.js~ [↪](https://github.com/gorhill/uBlock/blob/a94df7f3b27080ae2dcb3b914ace39c0c294d2f6/src/web_accessible_resources/ampproject_v0.js)
