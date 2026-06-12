@@ -25,7 +25,7 @@ uBO's JSONPath implementation extends the syntax of the official spec in order t
 
 ### Regex-based selector
 
-Ability to selector using a regex, example: `v2:$../^b/..price`. Regex-based selectors can be used with either the bracket- or dot-notation syntax, so this also works: `v2:$..[/^b/]..price`.
+Ability to select using a regex, example: `v2:$../^b/..price`. Regex-based selectors can be used with either the bracket- or dot-notation syntax, so this also works: `v2:$..[/^b/]..price`.
 
 ### String-related comparison operators
 
