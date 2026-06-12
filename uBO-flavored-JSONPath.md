@@ -26,23 +26,23 @@ uBO's JSONPath implementation extends the syntax of the official spec in order t
 ### String-related comparison operators
 
 - `^=`: to test that the string value looked up by the query starts with a specific pattern, examples:
-    - `$..book[?@.author^="E"]`
+    - `v2:$..book[?@.author^="E"]`
 - `$=`: to test that the string value looked up by the query ends with a specific pattern, examples:
-    - `$..book[?@.author$="h"]`
+    - `v2:$..book[?@.author$="h"]`
 - `*=`: to test that the string value looked up by the query includes a specific pattern, examples:
-    - `$..book[?@.author*="n"]`
+    - `v2:$..book[?@.author*="n"]`
 - `=/.../`: to test that the string value looked up by the query matches a specific regex, examples:
-    - `$..book[?@.author=/R/]`
+    - `v2:$..book[?@.author=/R/]`
 
 ### Assignments
 
 Typically when a JSONPath query results in a non empty resultset, the looked up properties are removed from the target object:
 
-- `$..book[?@.price>10]` will remove all the books which price is higher than 10.
+- `v2:$..book[?@.price>10]` will remove all the books which price is higher than 10.
 
 When a JSONPath query is used in a trusted context, new values can be assigned, example:
 
-- `$..book[?@.price].price=0` will look up all the books which price is higher than 10 and set their price to 0.
+- `v2:$..book[?@.price].price=0` will look up all the books which price is higher than 10 and set their price to 0.
 
 If present, the assignment value must be one of:
 
