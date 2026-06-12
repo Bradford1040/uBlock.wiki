@@ -10,8 +10,8 @@ Not supported:
 - Selectors with logical operators: `$.o[?@.u || @.x]`, `$.o[?@>1 && @<4]`
 - Function-based selectors: `$.a[?match(@.b, "[jk]")]`, `$.a[?search(@.b, "[jk]")]`
     - However note that there are equivalent short-hand uBO-flavored syntax for some functions:<br>
-      `$[?match(@.date, "1974-05-..")]` => `$[?@.date=/^1974-05-..$/]`<br>
-      `$[?search(@.author, "[BR]ob")]` => `$[?@.author=/[BR]ob/]`
+      `$[?match(@.date, "1974-05-..")]` => `v2:$[?@.date=/^1974-05-..$/]`<br>
+      `$[?search(@.author, "[BR]ob")]` => `v2:$[?@.author=/[BR]ob/]`
 - Parenthesis in selectors: these are not required anyway as per spec
 
 Supported:
