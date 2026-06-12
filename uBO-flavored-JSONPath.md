@@ -42,7 +42,7 @@ Typically when a JSONPath query results in a non empty resultset, the looked up 
 
 When a JSONPath query is used in a trusted context, new values can be assigned, example:
 
-- `v2:$..book[?@.price].price=0` will look up all the books which price is higher than 10 and set their price to 0.
+- `v2:$..book[?@.price>20].price=0` will look up all the books which price is higher than 20 and set their price to 0.
 
 If present, the assignment value must be one of:
 
