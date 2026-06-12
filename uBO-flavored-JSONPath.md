@@ -9,6 +9,9 @@ Not supported:
 - Child segment with multiple filter selectors: `$.o[?@<3, ?@>7]`
 - Selectors with logical operators: `$.o[?@.u || @.x]`, `$.o[?@>1 && @<4]`
 - Function-based selectors: `$.a[?match(@.b, "[jk]")]`, `$.a[?search(@.b, "[jk]")]`
+    - However note that there are equivalent short-hand uBO-flavored syntax for some functions:<br>
+      `$[?match(@.date, "1974-05-..")]` => `$[?@.date=/^1974-05-..$/]`<br>
+      `$[?search(@.author, "[BR]ob")]` => `$[?@.author=/[BR]ob/]`
 - Parenthesis in selectors: these are not required anyway as per spec
 
 Supported:
