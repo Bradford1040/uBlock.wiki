@@ -70,7 +70,7 @@ A quantifier is one of the forms `{x}`, `{x,}`, `{,y}`, `{x,y}`, and is used to 
 
     v2:$.store.bicycle{1,};$..book[?@.price<10]
 
-The above query is composed of two chained sub-queries. The first one is to assert that the cardinality of `$.store.bicycle` must one or more. If the assertion fails, the whole query return an empty set even if the second sub-query would otherwise return a non-empty resultset. When the quantifier is exactly `{1,}`, it can be omitted:
+The above query is composed of two chained sub-queries. The first one is to assert that the cardinality of `$.store.bicycle` must one or more. If the assertion fails, the whole query returns an empty set even if the second sub-query would otherwise return a non-empty resultset. When the quantifier is exactly `{1,}`, it can be omitted:
 
     v2:$.store.bicycle;$..book[?@.price<10]
 
