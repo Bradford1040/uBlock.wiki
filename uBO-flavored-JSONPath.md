@@ -21,7 +21,11 @@ Supported:
 - Filter selector: `$.a[?@>3.5]`, `$..book[?@.price<10]`
 - Comparison operator in filter selectors: `==`, `!=`, `<`. `<=`, `>`, `>=`
 
-uBO's JSONPath implementation extends the syntax of the official spec in order to accomplish its duty as a filtering tool for filter list authors.
+uBO's JSONPath implementation extends the syntax of the official spec in order to accomplish its duty as a filtering tool for filter list authors. Details of the extended syntax is documented in the following sections.
+
+### Regex-based selector
+
+Ability to selector using a regex, example: `v2:$../^b/..price`. Regex-based selectors can be used with either the bracket- or dot-notation syntax, so this also works: `v2:$..[/^b/]..price`.
 
 ### String-related comparison operators
 
@@ -59,6 +63,7 @@ If present, the assignment value must be one of:
         - Use `${obj}` to replace an argument in the list with the looked up object
         - Use `${key}` to replace an argument in the list with the looked up property name
         - Use `${val}` to replace an argument in the list with the looked up property value
+    - Example: `v2:$.["onload","onerror"]=call(["${obj}","removeAttribute","${key}"])`
 
 ### Chaining
 
