@@ -72,7 +72,7 @@ If present, the assignment value must be one of:
 
 The official JSONPath specification does not support looking up properties in one path conditional to the existence (or absence) of a property in another path. This is often a requirement for filter list authors.
 
-The solution for uBO's JSONPath implementation is to chain multiple `;`-separated sub-queries, whereas processing is aborted when a segment in the chain fails to match a _quantifier_.
+The solution for uBO's JSONPath implementation is to chain multiple `;`-separated sub-queries, whereas processing is aborted when a sub-query in the chain fails to match a _quantifier_.
 
 A quantifier is one of the forms `{x}`, `{x,}`, `{,y}`, `{x,y}`, and is used to either assert the presence of a specific number of matches in the resultset of a sub-query. Quantifiers can only be used in chained sub-queries, and never for the last sub-query in the chain. Example:
 
