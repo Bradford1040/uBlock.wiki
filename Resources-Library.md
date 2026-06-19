@@ -80,7 +80,11 @@
 - [overlay-buster](#overlay-busterjs-)
 - [alert-buster](#alert-busterjs-)
 - [`edit`-suite-of-scriptlets](#edit-suite-of-scriptlets)
-
+  - [json-edit](#json-edit)
+  - [json-edit-xhr-response](#json-edit-xhr-response)
+  - [json-edit-xhr-request](#json-edit-xhr-request)
+  - [json-edit-fetch-response](#json-edit-fetch-response)
+  - [json-edit-fetch-request](#json-edit-fetch-request)
 ***
 
 ## Available defuser scriptlets
