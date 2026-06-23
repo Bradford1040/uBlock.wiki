@@ -1716,6 +1716,7 @@ Examples:
  - `example.com##+js(set-cookie, CookieConsent, 1)`
  - `example.com##+js(set-cookie, gdpr-settings-cookie, true)`
  - `example.com##+js(set-cookie, cookie_consent, ok, none)`
+ - `example.com##+js(set-cookie, CookieConsent, 1, , reload, 1)`
 
 Also see: 
 - [trusted-set-cookie](#trusted-set-cookiejs-)
