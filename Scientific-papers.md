@@ -1,3 +1,8 @@
+### 2026
+
+* "Users Pay Twice: The Hidden Energy Cost of Web Advertising"
+  * https://hal.science/hal-05479340v1/file/Pelissier_etal_WebConf_2026_Users_Pay_Twice.pdf
+
 ### 2025
 
 * "Privacy vs. Profit: The Impact of Google's Manifest Version 3 (MV3) Update on Ad Blocker Effectiveness"
