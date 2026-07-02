@@ -1,8 +1,8 @@
 The following documentation refers to the most recent implementation of "uBO flavored JSONPath" (uBO 1.72.0+) which is meant to be conform to ["RFC 9535: JSONPath: Query Expressions for JSON"](https://www.rfc-editor.org/info/rfc9535/). The legacy implementation was not conformant and should no longer be used starting with uBO 1.72.0, and legacy syntax should be replaced as soon as feasible -- eventually support for the legacy syntax will be dropped.
 
-In order to keep compatibility of existing filter lists with the legacy implementation, filter list authors **must** prefix their JSONpath with `v2:` to ensure it is not interpreted using legacy implementation code paths. The prefix `v2:` is not necessary when the non-prefixed version of a query is conform to RFC9535. Eventually when support for the legacy implementation is completely removed, the prefix will become unnecessary.
+In order to keep compatibility of existing filter lists with the legacy implementation, filter list authors **must** prefix their JSONPath with `v2:` to ensure it is not interpreted using legacy implementation code paths. The prefix `v2:` is not necessary when the non-prefixed version of a query conforms to RFC9535. Eventually when support for the legacy implementation is completely removed, the prefix will become unnecessary.
 
-uBO's JSONPath is a partial implementation of the official [RFC9535](https://www.rfc-editor.org/info/rfc9535/), such that existing JSONPath tools (i.e. [JSONPath Online Evaluator](https://jsonpath.com/)) can be used to help craft valid JSONPath queries. Not all the syntax details are supported because there were no need for them while a primary goal is to keep the JSONPath implementation small.
+uBO's JSONPath is a partial implementation of the official [RFC9535](https://www.rfc-editor.org/info/rfc9535/), such that existing JSONPath tools (i.e. [JSONPath Online Evaluator](https://jsonpath.com/)) can be used to help craft valid JSONPath queries. Not all the syntax details are supported because there was no need for them while a primary goal is to keep the JSONPath implementation small.
 
 Not supported:
 - Array slice selector: `$[1:5:2]`, `$..book[:2]`
@@ -78,7 +78,7 @@ A quantifier is one of the forms `{x}`, `{x,}`, `{,y}`, `{x,y}`, and is used to 
 
     v2:$.store.bicycle{1,};$..book[?@.price<10]
 
-The above query is composed of two chained sub-queries. The first one is to assert that the cardinality of `$.store.bicycle` must one or more. If the assertion fails, the whole query returns an empty set even if the second sub-query would otherwise return a non-empty resultset. When the quantifier is exactly `{1,}`, it can be omitted:
+The above query is composed of two chained sub-queries. The first one is to assert that the cardinality of `$.store.bicycle` must be one or more. If the assertion fails, the whole query returns an empty set even if the second sub-query would otherwise return a non-empty resultset. When the quantifier is exactly `{1,}`, it can be omitted:
 
     v2:$.store.bicycle;$..book[?@.price<10]
 
