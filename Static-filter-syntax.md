@@ -106,6 +106,13 @@ Another example is to compile a block of filters only if uBO is _not_ running as
 !#endif
 ```
 
+Conditions can be combined using `&&`. For example, compile in all versions of uBO except on mobile devices.
+```adb
+!#if (ext_ublock && !env_mobile)
+...
+!#endif
+```
+
 Support for preprocessor directives is the result of discussion with AG developers. See <https://github.com/AdguardTeam/AdguardBrowserExtension/issues/917>.
 
 After [1.50.1b9](https://github.com/gorhill/uBlock/commit/194354cd5d776f99c10381102afea13e5d018756), uBO is fully compatible with the `!#if` directives found throughout AdGuard's filter lists.
