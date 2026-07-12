@@ -131,7 +131,7 @@ This is a collection of various filter lists, grouped by purpose. To use a speci
 
 #### Important
 
-The more filter lists are selected, the higher the likelihood of websites breakages and interferrences between filter lists. The quality of the selected filter lists also affects the likelihood of website breakage. The _EasyList_ and _AdGuard_ -related filter lists are high-quality filter lists, as they are actively maintained. Hence to avoid possible websites breakages and interferrences between different filter lists, some non-uBlock filter lists are unchecked by default and need to be manually enabled by users at their own risk, and breakages caused by such additional filters lists are to be reported to issue trackers of the lists, for example: https://github.com/easylist/easylist or https://github.com/AdguardTeam/AdguardFilters, because https://github.com/uBlockOrigin/uAssets tracker is mainly reserved for issues related to uBlock's stock filter lists.
+The more filter lists are selected, the higher the likelihood of websites breakages and interferrences between filter lists. The quality of the selected filter lists also affects the likelihood of website breakage. The _EasyList_ and _AdGuard_ -related filter lists are high-quality filter lists, as they are actively maintained. Hence to avoid possible websites breakages and interferrences between different filter lists, some non-uBlock filter lists are unchecked by default and need to be manually enabled by users at their own risk, and breakages caused by such additional filters lists are to be reported to issue trackers of the lists, for example: https://github.com/easylist/easylist or https://github.com/AdguardTeam/AdguardFilters, because https://github.com/uBlockOrigin/uAssets tracker is mainly reserved for issues related to uBlock's stock filter lists. However, issues with the `AdGuard/uBO – URL Tracking Protection` built-in filter list should be still reported to uAssets because uBO uses a custom version of the list which first needs to be investigated by uBO team and if the issue is with AdGuard list the team will relay the issue to Adguard.
 
 #### AdGuard filter lists in uBlock
 
@@ -141,6 +141,8 @@ However keep in mind that some of them are slightly modified and adapted by AdGu
 [LINK for AdGuard](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt), while `AdGuard – Ads` used in uBlock is stored in: [LINK for uBlock](https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt). 
 
 Additionaly, `AdGuard – Ads` (Base Filter) list in AdGuard is combined with `EasyList`, while in uBlock, `EasyList` and `AdGuard – Ads` exist separately.
+
+There is also `AdGuard/uBO – URL Tracking Protection` list that was originally derived from [AdGuard URL Tracking filter](https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_17_TrackParam/filter.txt) but then is modified and enhanced by uBO team. 
 
 Also, 100% compatibility all the time between uBO and AG extensions, even when using the same filter list, is not guaranteed, because some filters might be just not 100% compatible, like it's not guaranteed that the same website will work/look 100% same in different browsers (for example: Firefox vs Chrome), related issue: [Same filters and diff extensions but diff results, why?](https://github.com/uBlockOrigin/uAssets/discussions/24340)
 
