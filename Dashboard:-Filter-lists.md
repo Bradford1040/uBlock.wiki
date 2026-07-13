@@ -21,7 +21,7 @@ The likelihood of page breakage increases with more filter lists added. When thi
 
 ---
 
-uBO discards duplicate filters, so the number of filters used within a filter list depends on how many duplicates were detected. The order in which filter lists get loaded into memory is undefined.
+uBO [discards duplicate filters](./Launch-and-filter-lists-load-performance), so the number of filters used within a filter list depends on how many duplicates were detected inside the filter list (internal duplicates) and in other filter lists as well (duplicates between filter lists, including "_My filters_"), therefore situations may occur in which a filter list shows that not all of its filters are used, for example "used 9000 out of 10000" or even "0 filters used out of xxxxx" - in the latter case this means that there are at least 2 identical filters lists (for example "_uBlock filters – Cookie Notices_") or one of them is bigger and contains the smaller embeded inside. The order in which filter lists get loaded into memory is undefined, therefore number of filters used in each filter list might change every time filter lists are changed or updated.
 
 When you hover the cursor over the clock icon of a filter list, a tooltip will display the last updated time. If you click the clock icon, uBO will mark the list as out-of-date. Outdated lists will be automatically updated in the background when you check the _Auto update filter lists_ option. You can force update outdated lists immediately by clicking the _Update now_ button.
 
