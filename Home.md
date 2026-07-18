@@ -14,7 +14,7 @@
     - [Downloaded package](https://github.com/gorhill/uBlock/tree/master/dist#install)
     - [Source (for developers)](https://github.com/gorhill/uBlock/tree/master/dist#build-instructions-for-developers)
     - [uBlock Origin Core (Node.js)](https://github.com/gorhill/uBlock/tree/master/platform/npm#ublock-origin-core)
-    - [About Safari, Canary, Tor and Kiwi support](./About-Safari-and-Canary-support)
+    - [About Safari, Canary, Tor, Kiwi and Brave support](./About-Safari-and-Canary-support)
     - [About Google Chrome's "This extension may soon no longer be supported"](./About-Google-Chrome's-“This-extension-may-soon-no-longer-be-supported”)
 - [The toolbar icon](./Toolbar-icon)
 - [The popup user interface](./Quick-guide:-popup-user-interface)
