@@ -46,3 +46,8 @@ Since by default Tor browser runs in Private mode (Incognito), uBlock extension 
 
 uBlock most likely will work in Kiwi, but since Kiwi is not officially supported by uBlock, some issues might occur, see related issues:
 - https://github.com/uBlockOrigin/uBlock-issues/issues?q=in%3Atitle+kiwi
+
+### Brave
+
+Since the deprecation of MV2, uBO has been Brave-hosted, which means Brave has been hosting uBO and few other MV2 extensions in its own repository:
+- https://brave.com/blog/brave-shields-manifest-v3/
