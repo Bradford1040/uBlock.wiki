@@ -28,6 +28,6 @@ This is just to demonstrate that the permissions _alone_ do not tell the whole s
 - Under which license does the code fall?
 - Is there a home server?
 - What network requests are made by an extension behind the scene?
-    - uBO's logger allows you to see it's own [behind-the-scene network requests](https://github.com/uBlockOrigin/uBlock-issues/wiki/Behind-the-scene-network-requests) (mainly to GitHub, for updating filter lists).
+    - uBO's logger allows you to see its own [behind-the-scene network requests](https://github.com/uBlockOrigin/uBlock-issues/wiki/Behind-the-scene-network-requests) (mainly to GitHub, for updating filter lists).
 - How is an extension monetizing itself?
     - Learning about this factor will help you best understand whether the extension's developer's interests are aligned or at odds with yours.
