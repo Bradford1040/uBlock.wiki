@@ -1,5 +1,5 @@
 ### Safari
-There was support for Safari in the past, several years ago, but not anymore, and it's unknown whether will be again or not, however there are currrently ongoing active main discussions regarding it's revival in the coming future:
+There was support for Safari in the past, several years ago, but not anymore, and it's unknown whether there will be again or not, however there are currently ongoing active main discussions regarding its revival in the coming future:
 - [Explanation of the state of uBlock Origin (and other blockers) for Safari](https://github.com/el1t/uBlock-Safari/issues/158)
 - [feature: maybe it's time to rethink the possibility of porting to Safari](https://github.com/uBlockOrigin/uBOL-home/issues/52)
 - [Safari Version](https://github.com/gorhill/uBlock/issues/1596)
