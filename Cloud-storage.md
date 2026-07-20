@@ -44,7 +44,7 @@ Cloud storage providers may refuse an export operation if you reach the cloud st
 
 If you do not have a syncing account with your browser vendor, I have observed that the cloud storage feature can still be used as a local clipboard to save a pane's settings. It might be convenient sometimes, but please do not use cloud storage to replace uBO's [backup feature](./Dashboard:-Settings#backuprestore-section). Regularly backing up your settings is recommended, especially for those having extensive custom static filters, custom rules, or trusted site directives.
 
-**Important:** Some browsers offer to use a passphrase for their sync feature to enable end-to-end encryption of the data stored for sync purposes ([example](https://support.google.com/chrome/answer/165139)). Using such as passphrase is strongly suggested.
+**Important:** Some browsers offer to use a passphrase for their sync feature to enable end-to-end encryption of the data stored for sync purposes ([example](https://support.google.com/chrome/answer/165139)). Using such a passphrase is strongly suggested.
 
 #### Caveats
 
