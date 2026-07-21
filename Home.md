@@ -57,6 +57,7 @@
     - [Badware risks](./Badware-risks)
 - [Few words about re-design of uBO's user interface](./Few-words-about-re‐design-of-uBO's-user-interface)
 - [Reference answers to various topics seen in the wild](./Reference-answers-to-various-topics-seen-in-the-wild)
+   - [Counterpoints](./Counterarguments)
 - [Overview of uBlock's network filtering engine](./Overview-of-uBlock's-network-filtering-engine)
     - [Overview of uBlock's network filtering engine: details](./Overview-of-uBlock's-network-filtering-engine:-details)
     - [Does uBlock Origin block ads or just hide them?](./Does-uBlock-Origin-block-ads-or-just-hide-them%3F)
@@ -80,6 +81,7 @@
     - [Own memory usage: benchmarks over time](./Own-memory-usage:-benchmarks-over-time)
     - [Contributed memory usage: benchmarks over time](./Contributed-memory-usage:-benchmarks-over-time)
     - [Can uBO crash a browser?](./Can-uBO-crash-a-browser%3F)
+- [Privacy stuff](./Privacy-stuff)
 - [Tools, tests](./Tools)
 - [Deploying uBlock Origin](./Deploying-uBlock-Origin)
 - [Proposal for integration/unit testing](https://github.com/uBlockOrigin/uBlock-issues/issues/36)
@@ -94,15 +96,13 @@
     - [How to use uBlock Origin advanced user mode tutorial ↗︎](https://www.youtube.com/watch?v=2lisQQmWQkY)
     - [Firefox: uBlock Origin – Firefox-Kompendium Teil2 ↗︎](https://www.kuketz-blog.de/firefox-ublock-origin-firefox-kompendium-teil2/)
     - [Beginners Cheat Sheet - "Syntax Meanings That Are Actually Human Readable" ↗︎](https://github.com/DandelionSprout/adfilt/blob/master/Wiki/SyntaxMeaningsThatAreActuallyHumanReadable.md)
+- [Tricks and tips waterfall](./Tips-and-tricks-waterfall)
+- [How to ...](./How-to-...)
 - [Scientific papers](./Scientific-papers)
 
 
 <details><summary>Unsorted topics:</summary>
 
-- [Privacy stuff](./Privacy-stuff)
-- [Tricks and tips waterfall](./Tips-and-tricks-waterfall)
-- [How to ...](./How-to-...)
-- [Counterpoints: unsorted](./Counterarguments)
 - [Reference description of uBO in various extensions stores](./Reference-description-of-uBO-in-various-extensions-stores)
 - [Draft version of this wiki](https://github.com/uBlockOrigin/uBlock-issues/wiki)
 - [uBO's unofficial websites](./Unofficial-websites)
