@@ -55,6 +55,7 @@
 - [trusted-replace-outbound-text](#trusted-replace-outbound-textjs-) _(trusted-rpot)_ [Trusted]
 - [spoof-css](#spoof-cssjs-)
 - [prevent-canvas](#prevent-canvasjs-)
+- [prevent-dialog](#prevent-dialogjs-)
 - [href-sanitizer](#href-sanitizerjs-)
 - [disable-newtab-links](#disable-newtab-linksjs-)
 - [close-window](#close-windowjs-) _(window-close-if)_
@@ -1955,6 +1956,23 @@ Examples:
 
 References: https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/getContext
 
+***
+
+### prevent-dialog.js [↪](https://github.com/gorhill/uBlock/blob/fd12d01928da622c87e2d046e2c8dfdf8efe4eea/src/js/resources/prevent-dialog.js)
+
+New in [1.68.1b0](https://github.com/gorhill/uBlock/commit/fd12d01928)
+
+Programmatically close `dialog` elements.
+
+Parameters:
+- optional, an additional selector used to choose which `dialog` elements
+to close. The word `dialog` is added automatically and should not be
+included in the parameter.
+
+Examples:
+* `example.com##+js(prevent-dialog)`
+* `example.com##+js(prevent-dialog, [open])`
+* `flip.hu##+js(prevent-dialog, :has(.cookie-modal))`
 
 ***
 
