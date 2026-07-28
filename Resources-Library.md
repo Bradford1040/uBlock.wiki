@@ -1342,11 +1342,11 @@ matches `ed5ce21c7d7c95c8662c7844c0f4a4dc` or any similiar value in `"csrf_token
 matches `true` in `"adblock":{"enabled":true` and replaces it with `false` resulting in a new spoofed value: `"adblock":{"enabled":false`
 - `example.com##+js(trusted-replace-outbound-text, eval, ads:true, ads:false, encoding, base64)` For instance, `eval('"YWRzOnRydWU="')` which decoded value is 'ads:true', will return 'YWRzOmZhbHNl' which is 'ads:false' after decoding.
 
-When the replacement starts with `json:`, it will be first decoded using JSON.parse() (since [1.59.1b8](https://github.com/gorhill/uBlock/commit/0dcb985601)), example:
+When the replacement starts with `json:`, it will be first decoded using `JSON.parse()` (since [1.59.1b8](https://github.com/gorhill/uBlock/commit/0dcb985601)), example:
 
 - `example.com##+js(trusted-replace-outbound-text, somefn, json:"ok")`
 
-The doublequotes are required since this is what JSON.parse()
+The doublequotes are required since this is what `JSON.parse()`
 expects as a valid JSON string.
 
 <br>
@@ -2141,7 +2141,7 @@ Parameters:
  
 #### `json-edit`
 
-Edit object generated through JSON.parse(). Properties can only be removed.
+Edit object generated through `JSON.parse()`. Properties can only be removed.
 
 Parameters:
 - required, a uBO-flavored JSONPath query.
