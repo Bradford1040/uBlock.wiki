@@ -905,6 +905,8 @@ Examples of usage:
       // &ads=1 will be replaced with &ads=0
       ```
 
+Also see:
+- [AdGuard `trusted-replace-argument`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-trusted-scriptlets.md#trusted-replace-argument)
 
 ***
 
