@@ -10,6 +10,23 @@ chrome.google.com/webstore/*
 chromewebstore.google.com
 ```
 
+These are also restricted Edge-specific domains:
+
+```
+microsoftedge.microsoft.com/addons/*
+copilot.microsoft.com
+*.cloud.microsoft
+edgeservices.bing.com
+explore.microsoft.com
+www.microsoft365.com
+```
+
+This is also a restricted Opera-specific domain:
+
+```
+addons.opera.com
+```
+
 These are restricted Firefox<sup>2</sup> domains:
 
 ```
@@ -20,7 +37,6 @@ addons.mozilla.org
 api.accounts.firefox.com
 content.cdn.mozilla.net
 discovery.addons.mozilla.org
-install.mozilla.org
 oauth.accounts.firefox.com
 profile.accounts.firefox.com
 support.mozilla.org
