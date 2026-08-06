@@ -2154,7 +2154,7 @@ Edit the object fetched through a XHR instance.
 
 Parameters:
 - Required, a uBO-flavored JSONPath query.
-- Optional, varags (name: value):
+- Optional, varargs (name: value):
     - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
 
 #### `json-edit-xhr-request`
@@ -2163,7 +2163,7 @@ Edit the object sent as the body in a XHR instance.
 
 Parameters:
 - Required, a uBO-flavored JSONPath query.
-- Optional, varags (name: value):
+- Optional, varargs (name: value):
     - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
 
 #### `json-edit-fetch-response`
@@ -2172,7 +2172,7 @@ Edit the object fetched through the fetch API.
 
 Parameters:
 - Required, a uBO-flavored JSONPath query.
-- Optional, varags (name: value):
+- Optional, varargs (name: value):
     - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
 
 #### `json-edit-fetch-request`
@@ -2181,7 +2181,7 @@ Edit the request body sent through the fetch API.
 
 Parameters:
 - Required, a uBO-flavored JSONPath query.
-- Optional, varags (name: value):
+- Optional, varargs (name: value):
     - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
 
 #### `jsonl-edit-xhr-response`
@@ -2190,7 +2190,7 @@ Edit the objects found in a JSONL resource fetched through a XHR instance.
 
 Parameters:
 - Required, a uBO-flavored JSONPath query.
-- Optional, varags (name: value):
+- Optional, varargs (name: value):
     - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
 
 #### `jsonl-edit-fetch-response`
@@ -2199,7 +2199,7 @@ Edit the objects found in a JSONL resource fetched through the fetch API.
 
 Parameters:
 - Required, a uBO-flavored JSONPath query.
-- Optional, varags (name: value):
+- Optional, varargs (name: value):
     - `propsToMatch`: a space-separated list of key:value pairs which must match for the editing take place
 
 ***
