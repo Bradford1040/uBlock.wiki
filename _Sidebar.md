@@ -8,7 +8,7 @@
     - [Source (for developers)](https://github.com/gorhill/uBlock/tree/master/dist#build-instructions-for-developers)
     - [uBlock Origin Core (Node.js)](https://github.com/gorhill/uBlock/tree/master/platform/nodejs#ublock-origin-core)
     - [About Safari, Canary, Tor and Kiwi support](./About-Safari-and-Canary-support)
-    - [About Google Chrome's "This extension may soon no longer be supported"](./About-Google-Chrome's-%22This-extension-may-soon-no-longer-be-supported%22)
+    - [About Google Chrome's "This extension may soon no longer be supported"](./About-Google-Chrome's-“This-extension-may-soon-no-longer-be-supported”)
 - [The toolbar icon](./Toolbar-icon)
 - [The popup user interface](./Quick-guide:-popup-user-interface)
     - [The per-site switches](./Per-site-switches)
@@ -55,7 +55,7 @@
     - [Overview of uBlock's network filtering engine: details](./Overview-of-uBlock's-network-filtering-engine:-details)
     - [Does uBlock Origin block ads or just hide them?](./Does-uBlock-Origin-block-ads-or-just-hide-them%3F)
     - [Doesn't uBlock Origin add overhead to page load?](./Doesn't-uBlock-Origin-add-overhead-to-page-load%3F)
-    - [About "Why uBlock Origin works so much better than Pi‑hole does?"](./About-%22Why-uBlock-Origin-works-so-much-better-than-Pi%E2%80%91hole-does%3F%22)
+    - [About "Why uBlock Origin works so much better than Pi‑hole does?"](./About-%E2%80%9CWhy-uBlock-Origin-works-so-much-better-than-Pi%E2%80%91hole-does%3F%E2%80%9D)
 - uBlock's blocking and protection effectiveness:
     - [uBlock and others: Blocking ads, trackers, malwares](./uBlock-and-others:-Blocking-ads,-trackers,-malwares)
     - [About "This other extension reports more stuff blocked!"](./About-%22This-other-extension-reports-more-stuff-blocked!%22)
