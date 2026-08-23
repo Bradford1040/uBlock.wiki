@@ -19,6 +19,7 @@ copilot.microsoft.com
 edgeservices.bing.com
 explore.microsoft.com
 www.microsoft365.com
+rewards.bing.com
 ```
 
 This is also a restricted Opera-specific domain:
