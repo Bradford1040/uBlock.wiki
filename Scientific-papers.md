@@ -1,7 +1,7 @@
 ### 2026
 
 * "Users Pay Twice: The Hidden Energy Cost of Web Advertising"
-  * https://hal.science/hal-05479340v1/file/Pelissier_etal_WebConf_2026_Users_Pay_Twice.pdf
+  * https://pelissier.eu/users-pay-twice/
 
 ### 2025
 
