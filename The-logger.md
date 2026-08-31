@@ -19,13 +19,15 @@ The color of a row hints at how the resource was filtered:
 - Gray: The request for the resource was allowed to go through ["Dynamic filtering"](./Dynamic-filtering) engine, because of [`noop` rule](./Dynamic-filtering:-quick-guide#noop-rules).
 - Green: The request for the resource was allowed to go through (`++`) because it matched a filter/rule whose purpose is to bypass a matching block filter/rule.
 - Yellow:
-    - A DOM element which was blocked by a cosmetic filter; OR
+    - A DOM element which was hidden or [removed (1)](./Static-filter-syntax#subjectremove) / [removed (2)](./Static-filter-syntax#html-filters) or [styled](./Static-filter-syntax#subjectstylearg) / [modified](./Static-filter-syntax#subjectremove-attrarg-subjectremove-classarg) by a cosmetic filter; OR
     - A blocked request for a resource was redirected (`<<`) to a local, "neutered" replacement resource.
+- Orange:
     - A defuser scriptlet was injected into the page (`+js(...)`)
 - Blue font:
     - Uncloaked [canonical name (CNAME)](https://wikipedia.org/wiki/CNAME_record) hostname.
     - A scriptlet injection additional logs
 
+If a yellow or orange row is crossed out, this means it has been cancelled by the corresponding exception filter (`#@#`): [Example 1](./Static-filter-syntax#static-extended-filtering), [Example 2](./Static-filter-syntax#scriptlet-injection), [Example 3](./The-logger#temporary-exception-filters).
 
 Particular columns indicate:
 1. Timestamp of the event
