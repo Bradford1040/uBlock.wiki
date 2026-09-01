@@ -5,6 +5,8 @@
 
 ### 2025
 
+* "Assessing Data Privacy on a Vendor Website"
+  * https://scholarworks.indianapolis.iu.edu/server/api/core/bitstreams/cc28c30c-29f0-4b82-9d9a-52344a8bc5f1/content
 * "Privacy vs. Profit: The Impact of Google's Manifest Version 3 (MV3) Update on Ad Blocker Effectiveness"
   * https://arxiv.org/abs/2503.01000
 * "Impact of ad blockers on computer power consumption: a comparative analysis of browser ad on and built-in browsers feature"
@@ -22,6 +24,9 @@ Ad-Blocking or Tracking-Protection Tools Break a Website’s User Experience"
   * https://www.usenix.org/system/files/sec23fall-prepub-83-nisenoff.pdf
 * "Early detection of new web tracking methods across 1.5 million sites"
   * https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4356699
+* "From Blocking to Breaking: Evaluating the Impact
+of Adblockers on Web Usability"
+  * https://arxiv.org/pdf/2410.23504
 * "Client-side energy and GHGs assessment of advertising and tracking in the news websites"
   * https://onlinelibrary.wiley.com/doi/10.1111/jiec.13376 (not freely available)
 
@@ -60,6 +65,14 @@ Ad-Blocking or Tracking-Protection Tools Break a Website’s User Experience"
 
 * "Analyse et comparaison des différents outils permettant de limiter ses traces numériques"
   * https://dial.uclouvain.be/memoire/ucl/object/thesis:19078
+* "Comparing privacy plugins"
+  * https://www.cs.ru.nl/bachelors-theses/2019/Nick_Nibbeling___4616146___Comparing_privacy_plugins.pdf
+
+### 2018
+
+* "Characterizing the Use of Browser-Based Blocking
+Extensions To Prevent Online Tracking"
+  * https://aruneshmathur.co.in/files/publications/SOUPS18_Tracking.pdf
 
 ### 2017
 
@@ -74,6 +87,9 @@ Ad-Blocking or Tracking-Protection Tools Break a Website’s User Experience"
 
 ### 2016
 
+* "MyTrackingChoices: Pacifying the Ad-Block War
+by Enforcing User Privacy Preferences"
+  * https://www.inrialpes.fr/planete/people/achara/papers/mtc_weis16.pdf
 * "What Ad Blockers Are (and Are Not) Doing"
   * https://web.cs.wpi.edu/~cew/papers/hotweb16.pdf
 
