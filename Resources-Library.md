@@ -31,7 +31,6 @@
 - [remove-cookie](#remove-cookiejs-) _(cookie-remover)_
 - [set-local-storage-item](#set-local-storage-itemjs-) / set-session-storage-item
 - [trusted-set-local-storage-item](#trusted-set-local-storage-itemjs-) / trusted-set-session-storage-item [Trusted]
-- [remove-cache-storage-item](#remove-cache-storage-itemjs-)
 - [call-nothrow](#call-nothrowjs-)
 - [prevent-setInterval](#prevent-setIntervaljs-) _(no-setInterval-if / nosiif / setInterval-defuser)_
 - [prevent-setTimeout](#prevent-setTimeoutjs-) _(no-setTimeout-if / nostif / setTimeout-defuser)_
@@ -1854,24 +1853,6 @@ Examples:
 Also see: 
 - [set-local-storage-item](#set-local-storage-itemjs-)
 - [AdGuard `trusted-set-local-storage-item`](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-trusted-scriptlets.md#trusted-set-local-storage-item)
-
-***
-
-### remove-cache-storage-item.js [↪](https://github.com/gorhill/uBlock/blob/66e3a1ad47162a89709e99072e5eaecdd83cb633/assets/resources/scriptlets.js#L4076)
-
-New in [1.55.1b23](https://github.com/gorhill/uBlock/commit/6c54731a728b06f89a66ddc851ebae3e19e45448)
-
-Removes cache storage item.
-
-Syntax: `...##+js(remove-cache-storage-item, cacheNamePattern[, urlPattern])`
-
-Parameters:
-- required, `cacheNamePattern`: the name of the cache to target. Plain string or _regex_.
-- optional, `urlPattern`: the URL of the resource to remove. Plain string or _regex_.  
-If no pattern is provided, the whole cache is removed.
-
-Reference: https://developer.mozilla.org/en-US/docs/Web/API/CacheStorage
-
 
 ***
 
